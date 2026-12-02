@@ -29,14 +29,6 @@ from changes to context, computation, and execution rules.
   <img src="assets/method-protocol.png" alt="Workflow analysis, decision substitution, and end-to-end evaluation" width="850">
 </p>
 
-*Three-stage method diagram cropped from Figure 1's original artwork in the
-[paper](https://arxiv.org/abs/2611.39088v1), under CC BY 4.0.
-Cropping preserves the original pixels, text, and arrows.
-[Original artwork](https://arxiv.org/html/2611.39088v1/jev_method_latex.png).*
-
-*三阶段方法图裁自[论文](https://arxiv.org/abs/2611.39088v1)图 1 的原始画布，遵循 CC BY 4.0 许可。裁剪保留了原始像素、文字和箭头。[查看原始画布](https://arxiv.org/html/2611.39088v1/jev_method_latex.png)。*
-
-
 ## Released code / 发布内容
 
 This is an evaluation-focused extraction from the local SkillOpt workspace.
