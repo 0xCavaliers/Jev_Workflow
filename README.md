@@ -18,25 +18,62 @@ the workflow proceeds; the host LLM handles the remaining generation.
 
 LLM 智能体应将哪些决策委托给专门的决策模型？我们在 OfficeQA Pro、ALFWorld 和 SpreadsheetBench 三个工作流中研究部分高层决策。Jev 接收任务上下文、执行证据，以及有限的候选选项或判断标准，其返回结果用于选择动作或调整工作流的执行过程；其余生成任务由主 LLM 完成。
 
-Delegation can help one host and hurt another. Adding decision points does not
-consistently improve performance or reduce host-token use. Workflow controls
-are therefore necessary to distinguish the contribution of Jev's judgments
-from changes to context, computation, and execution rules.
+We found that delegation can help one host and hurt another, and its effect
+can reverse across workflows. Adding more decision points does not consistently
+improve performance or reduce host-token use. Some gains also come from changes
+to context, computation, and execution rules, making workflow controls necessary
+to identify the contribution of Jev's judgments.
 
-决策委托可能帮助某个主模型，也可能损害另一个主模型的表现。增加委托决策点并不总能提高任务表现或减少主模型的 token 用量。因此，需要设置工作流对照，区分 Jev 判断本身的贡献与上下文、计算步骤和执行规则变化带来的影响。
+我们发现，决策委托可能帮助某个主模型，也可能损害另一个主模型的表现，其效果还可能在不同工作流之间发生反转。增加委托决策点并不总能提高任务表现或减少主模型的 token 用量。部分收益也来自上下文、计算步骤和执行规则的变化，因此需要通过工作流对照来识别 Jev 判断本身的贡献。
 
 <p align="center">
   <img src="assets/method-protocol.png" alt="Workflow analysis, decision substitution, and end-to-end evaluation" width="850">
 </p>
 
+### High-level replacement points / 高层替换点
+
+We organize ten candidate decision functions across planning, execution,
+feedback, and control. The experiments evaluate selected functions individually
+and in combination; their concrete implementations depend on the workflow.
+
+我们将十类候选决策功能划分为规划、执行、反馈和控制四个阶段，并对其中选定的功能进行单点与组合评测。各功能的具体实现随工作流而变化。
+
+| Stage | # | High-level Replacement Point | Description | Jev |
+| --- | --- | --- | --- | --- |
+| Planning | 1 | Strategy Selection | Select a strategy for solving the task, such as retrieval, computation, direct reasoning, or interaction. | Choice |
+| Planning | 2 | Plan / Replan Decision | Determine whether the current plan needs to be adjusted or replaced with a new plan. | Noul |
+| Planning | 3 | Task Requirement Interpretation | Identify the task's key constraints and expected output format, and determine which type of processing rules to apply next. | Choice |
+| Execution | 4 | Tool-use Decision | Determine whether the current step requires an external tool call. | Noul |
+| Execution | 5 | Tool Selection | Select an appropriate tool from the predefined set of available tools. | Choice |
+| Execution | 6 | Information Acquisition Strategy | Determine which type of information to acquire or inspect next, rather than directly generating search queries or operation parameters. | Choice |
+| Feedback | 7 | Information Sufficiency | Determine whether the available evidence is sufficient to support subsequent actions or whether more information is needed. | Noul / Score |
+| Feedback | 8 | Result Verification | Determine whether the current execution result satisfies the task requirements and intended goals. | Noul / Score |
+| Feedback | 9 | Failure Recovery | After an execution failure, decide whether to retry, adjust the strategy, or replan. | Choice |
+| Control | 10 | Termination / Escalation | Decide whether to continue execution, end the task, or escalate. | Choice |
+
+| 阶段 | 编号 | 高层替换点 | 定义 | Jev 接口 |
+| --- | --- | --- | --- | --- |
+| 规划 | 1 | 策略选择 | 选择解决任务的策略，例如检索、计算、直接推理或交互。 | Choice |
+| 规划 | 2 | 规划／重规划决策 | 判断是否需要调整当前计划，或用新计划替换当前计划。 | Noul |
+| 规划 | 3 | 任务需求解读 | 识别任务的关键约束和预期输出格式，确定后续应采用的处理规则。 | Choice |
+| 执行 | 4 | 工具使用决策 | 判断当前步骤是否需要调用外部工具。 | Noul |
+| 执行 | 5 | 工具选择 | 从预定义的可用工具集中选择合适的工具。 | Choice |
+| 执行 | 6 | 信息获取策略 | 选择下一步应获取或检查哪类信息，而非直接生成搜索词或操作参数。 | Choice |
+| 反馈 | 7 | 信息充分性 | 判断现有证据是否足以支持后续操作，或是否需要更多信息。 | Noul / Score |
+| 反馈 | 8 | 结果验证 | 判断当前执行结果是否满足任务要求和预期目标。 | Noul / Score |
+| 反馈 | 9 | 失败恢复 | 执行失败后，选择重试、调整策略或重新规划。 | Choice |
+| 控制 | 10 | 终止／升级处理 | 决定继续执行、结束任务，或升级处理。 | Choice |
+
 ## Released code / 发布内容
 
-This is an evaluation-focused extraction from the local SkillOpt workspace.
-It includes controllers, baseline environments, Skill prompts, YAML settings,
-metrics, and offline tests. Benchmark payloads, experiment trajectories, model
-weights, and the SkillOpt training application are not included.
+This repository provides implementations for evaluating single-point and
+combined decision delegation on OfficeQA Pro, ALFWorld, and SpreadsheetBench.
+It includes decision controllers, baseline workflows, Skill prompts, YAML
+configurations, evaluation metrics, and offline tests. Benchmark data must be
+obtained separately using the [data preparation instructions](data/README.md).
+Model weights and raw experiment trajectories are not distributed here.
 
-本仓库从本地 SkillOpt 工作目录中抽取与评测相关的实现，包含控制器、基线环境、Skill 提示词、YAML 配置、评测指标和离线测试，不包含基准数据、实验轨迹、模型权重及 SkillOpt 训练应用。
+本仓库提供 OfficeQA Pro、ALFWorld 和 SpreadsheetBench 上单点与组合决策委托的评测实现，包含决策控制器、基线工作流、Skill 提示词、YAML 配置、评测指标和离线测试。基准数据需按照[数据准备说明](data/README.md)单独获取，模型权重和原始实验轨迹不在本仓库中分发。
 
 | Workflow | Main single-point settings | Additional settings |
 | --- | --- | --- |
@@ -212,11 +249,11 @@ python scripts/analyze_spreadsheet_jev.py --help
 ```
 
 Read host and Jev token counts separately. A sum of their token counts is not
-a monetary cost estimate. Exact paper scores depend on model versions, data,
-prompts, and run settings. This extraction is not a frozen snapshot of every
-six-host experiment; raw results and per-run launch overrides are excluded.
+a monetary cost estimate. Reproducing the paper's exact scores requires matching
+model versions, data, prompts, and run settings. The repository does not include
+the raw results or complete per-run configuration snapshots for all six hosts.
 
-请分别查看主模型与 Jev 的 token 用量，两者相加并不能直接换算为费用。论文中的具体分数取决于模型版本、数据、提示词和运行设置。本次抽取并未冻结全部六个主模型实验的完整运行快照，也不包含原始结果和每次启动时覆盖的参数。
+请分别查看主模型与 Jev 的 token 用量，两者相加并不能直接换算为费用。复现论文中的具体分数需要匹配模型版本、数据、提示词和运行设置。本仓库不包含全部六个主模型的原始结果和完整的逐次运行配置快照。
 
 ## Offline tests / 离线测试
 
