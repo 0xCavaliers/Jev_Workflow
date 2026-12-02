@@ -1,0 +1,6 @@
+_base_: default.yaml
+# #2 alone: while the agent holds an object, Jev chooses every action (from the full admissible list);
+# searching and picking up stay with the LLM as in the baseline.
+env:
+  skill_init: ckpt/alfworld_jev_ctrl/gpt5.5_skill_hold2.md
+  jev_points: [2]

@@ -1,0 +1,6 @@
+_base_: default.yaml
+# #9 alone: on the step after the environment answers "Nothing happens.", Jev chooses the action
+# (from the full admissible list); every other step stays with the LLM as in the baseline.
+env:
+  skill_init: ckpt/alfworld_jev_ctrl/gpt5.5_skill_fail9.md
+  jev_points: [9]

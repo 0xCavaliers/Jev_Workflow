@@ -1,0 +1,17 @@
+_base_: ../spreadsheetbench/pro_eval_react.yaml
+# #8 Result Verification (ReAct baseline): after every `python solution.py` run, Jev decides whether
+# the saved output completes the task (Noul, 0.5), from the instruction, the script, the run output and
+# the answer-range evidence of the saved workbook (never the gold workbook).
+# "Yes": the loop ends right after that run. "No": if the LLM tries to stop, it is told the output is
+# not accepted (with the evidence) and keeps going; at most 2 refusals per task.
+# Inspecting and writing before the first run are unchanged.
+env:
+  name: spreadsheet_jev_ctrl
+  point: 8
+  gate: jev
+  verify_threshold: 0.5
+  max_stop_refusals: 2
+  jev_model: jev-latest
+  jev_endpoint: https://api.typesafe.ai/v1/systemone
+  jev_timeout: 60
+  jev_retries: 3

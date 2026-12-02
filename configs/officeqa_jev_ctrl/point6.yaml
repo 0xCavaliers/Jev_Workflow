@@ -1,0 +1,5 @@
+_base_: default.yaml
+# #6 (what to acquire after a rejected ledger) only runs after a #7 rejection, so it is tested as
+# [7, 6] and compared with point7.yaml.
+env:
+  jev_points: [7, 6]

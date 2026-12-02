@@ -1,0 +1,12 @@
+_base_: ../spreadsheetbench/pro_eval.yaml
+# #8 Result Verification: after the script runs, Jev decides whether to accept the output or send
+# it back for one revision. Evidence and feedback are the same as gate8_code.yaml.
+env:
+  name: spreadsheet_jev_ctrl
+  gate: jev
+  gate_threshold: 0.5
+  max_gate_revisions: 1
+  jev_model: jev-latest
+  jev_endpoint: https://api.typesafe.ai/v1/systemone
+  jev_timeout: 60
+  jev_retries: 3

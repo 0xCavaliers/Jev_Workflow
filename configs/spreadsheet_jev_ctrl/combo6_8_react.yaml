@@ -1,0 +1,3 @@
+_base_: verify8_react_jev.yaml
+env:
+  points: [6, 8]

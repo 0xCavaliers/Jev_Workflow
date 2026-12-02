@@ -1,0 +1,6 @@
+_base_: default.yaml
+# #7 alone: Jev decides which visible object to take (or none); every other decision, including
+# where to search, stays with the LLM as in the baseline.
+env:
+  skill_init: ckpt/alfworld_jev_ctrl/gpt5.5_skill_pickup7.md
+  jev_points: [7]

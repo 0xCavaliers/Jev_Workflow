@@ -1,0 +1,13 @@
+_base_: ../alfworld/pro_eval.yaml
+env:
+  name: alfworld_jev_ctrl
+  skill_init: ckpt/alfworld_jev_ctrl/gpt5.5_skill_search6_v2.md
+  # Jev decision points replacing baseline decisions; [] runs the plain baseline loop.
+  jev_points: [6]
+  # What Jev sees at #6: full = raw episode transcript (the LLM keeps the baseline's 2-step window);
+  # recent2 = exactly the LLM's own step view. Jev picks the admissible go to/open action and it is executed directly.
+  jev_history: full
+  jev_model: jev-latest
+  jev_endpoint: https://api.typesafe.ai/v1/systemone
+  jev_timeout: 60
+  jev_retries: 3

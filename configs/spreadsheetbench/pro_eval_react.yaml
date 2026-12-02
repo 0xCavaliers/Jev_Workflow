@@ -1,0 +1,6 @@
+_base_: pro_eval.yaml
+# ReAct baseline: the LLM explores the workbook with a python-only bash tool, writes solution.py
+# with write_file, runs it (auto-verify appended to the output) and stops by not calling a tool.
+env:
+  mode: react
+  max_turns: 30

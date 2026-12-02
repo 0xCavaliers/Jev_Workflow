@@ -1,0 +1,6 @@
+_base_: default.yaml
+# #3 alone: Jev classifies the task type once per episode; the LLM keeps the full baseline skill and
+# every prompt carries a note with that type and its entries from the skill's Task Types table.
+env:
+  skill_init: ckpt/alfworld/gpt5.5_skill.md
+  jev_points: [3]

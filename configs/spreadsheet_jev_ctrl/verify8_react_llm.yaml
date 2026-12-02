@@ -1,0 +1,6 @@
+_base_: verify8_react_jev.yaml
+# Control for verify8_react_jev.yaml: the same state (instruction, script, run output, answer-range
+# evidence) and the same question go to the target LLM in a separate call, which answers true/false.
+# Accept / refuse-stop flow, refusal cap and feedback are identical; no Jev call.
+env:
+  gate: llm

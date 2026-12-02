@@ -1,0 +1,1314 @@
+{
+  "description": "Hashes identify local source files before release packaging changes.",
+  "files": [
+    {
+      "path": "LICENSES/SkillOpt-MIT.txt",
+      "source": "SkillOpt/LICENSE",
+      "source_sha256": "9515a04280cf50ce154eb3ab8fa375c7cc5e6b45ea5cb23b7ff3830737020c15",
+      "modified": false,
+      "release_sha256": "9515a04280cf50ce154eb3ab8fa375c7cc5e6b45ea5cb23b7ff3830737020c15"
+    },
+    {
+      "path": "ckpt/alfworld/gpt5.5_skill.md",
+      "source": "SkillOpt/ckpt/alfworld/gpt5.5_skill.md",
+      "source_sha256": "c8219398bf587dae9c33f832f97ed749ea0de978ef8627840df139e0fc3fff20",
+      "modified": false,
+      "release_sha256": "c8219398bf587dae9c33f832f97ed749ea0de978ef8627840df139e0fc3fff20"
+    },
+    {
+      "path": "ckpt/alfworld_jev_ctrl/gpt5.5_skill_combo6_2.md",
+      "source": "SkillOpt/ckpt/alfworld_jev_ctrl/gpt5.5_skill_combo6_2.md",
+      "source_sha256": "90543788a72ccb55251641100b9e495efdce820b169e0f8c29d1e17a0c765785",
+      "modified": false,
+      "release_sha256": "90543788a72ccb55251641100b9e495efdce820b169e0f8c29d1e17a0c765785"
+    },
+    {
+      "path": "ckpt/alfworld_jev_ctrl/gpt5.5_skill_combo6_2_9.md",
+      "source": "SkillOpt/ckpt/alfworld_jev_ctrl/gpt5.5_skill_combo6_2_9.md",
+      "source_sha256": "3bf86f77e21ac149dac41fbb7346e5762463da2fd0fac0fa42fb1adc9f5a16f0",
+      "modified": false,
+      "release_sha256": "3bf86f77e21ac149dac41fbb7346e5762463da2fd0fac0fa42fb1adc9f5a16f0"
+    },
+    {
+      "path": "ckpt/alfworld_jev_ctrl/gpt5.5_skill_combo6_7.md",
+      "source": "SkillOpt/ckpt/alfworld_jev_ctrl/gpt5.5_skill_combo6_7.md",
+      "source_sha256": "9e64eaeb9581c2446e16b481975abb0b34c1336ffe2739dc90e866f18acf606d",
+      "modified": false,
+      "release_sha256": "9e64eaeb9581c2446e16b481975abb0b34c1336ffe2739dc90e866f18acf606d"
+    },
+    {
+      "path": "ckpt/alfworld_jev_ctrl/gpt5.5_skill_fail9.md",
+      "source": "SkillOpt/ckpt/alfworld_jev_ctrl/gpt5.5_skill_fail9.md",
+      "source_sha256": "44d5ffa748b1c6038f88542373e5c3539c9eb3358a01ed6522abde002120b3ba",
+      "modified": false,
+      "release_sha256": "44d5ffa748b1c6038f88542373e5c3539c9eb3358a01ed6522abde002120b3ba"
+    },
+    {
+      "path": "ckpt/alfworld_jev_ctrl/gpt5.5_skill_hold2.md",
+      "source": "SkillOpt/ckpt/alfworld_jev_ctrl/gpt5.5_skill_hold2.md",
+      "source_sha256": "8c6a2bcf8b6285d85f12e3bf387c637e9165c87cb55705a56cd9516cf1969063",
+      "modified": false,
+      "release_sha256": "8c6a2bcf8b6285d85f12e3bf387c637e9165c87cb55705a56cd9516cf1969063"
+    },
+    {
+      "path": "ckpt/alfworld_jev_ctrl/gpt5.5_skill_pickup7.md",
+      "source": "SkillOpt/ckpt/alfworld_jev_ctrl/gpt5.5_skill_pickup7.md",
+      "source_sha256": "760bd5b8eab17feab8e4eaf520465092d274c9e9ca66694b6e77d2c81c41be06",
+      "modified": false,
+      "release_sha256": "760bd5b8eab17feab8e4eaf520465092d274c9e9ca66694b6e77d2c81c41be06"
+    },
+    {
+      "path": "ckpt/alfworld_jev_ctrl/gpt5.5_skill_search6.md",
+      "source": "SkillOpt/ckpt/alfworld_jev_ctrl/gpt5.5_skill_search6.md",
+      "source_sha256": "c3521aede3ce4a7e32b7567a7a1308c01dbc4bced424bf8a27f6df596bae1fd7",
+      "modified": false,
+      "release_sha256": "c3521aede3ce4a7e32b7567a7a1308c01dbc4bced424bf8a27f6df596bae1fd7"
+    },
+    {
+      "path": "ckpt/alfworld_jev_ctrl/gpt5.5_skill_search6_v2.md",
+      "source": "SkillOpt/ckpt/alfworld_jev_ctrl/gpt5.5_skill_search6_v2.md",
+      "source_sha256": "202a3450ab82e820fb933e1fc2c4f818ae7ef376318cdbe1b117415872e2fd4e",
+      "modified": false,
+      "release_sha256": "202a3450ab82e820fb933e1fc2c4f818ae7ef376318cdbe1b117415872e2fd4e"
+    },
+    {
+      "path": "ckpt/officeqa/gpt5.5_skill.md",
+      "source": "SkillOpt/ckpt/officeqa/gpt5.5_skill.md",
+      "source_sha256": "fc15969126fbc4bc0bb53b654df4984ff748d35965e1ba50af52aebe703aa59e",
+      "modified": false,
+      "release_sha256": "fc15969126fbc4bc0bb53b654df4984ff748d35965e1ba50af52aebe703aa59e"
+    },
+    {
+      "path": "ckpt/officeqa_jev_ctrl/gpt5.5_skill_ctrl.md",
+      "source": "SkillOpt/ckpt/officeqa_jev_ctrl/gpt5.5_skill_ctrl.md",
+      "source_sha256": "08db100b44d148a627ece6bcd0f71ae55fdeddecbac5644330947ae7f9d49e9f",
+      "modified": false,
+      "release_sha256": "08db100b44d148a627ece6bcd0f71ae55fdeddecbac5644330947ae7f9d49e9f"
+    },
+    {
+      "path": "ckpt/spreadsheetbench/gpt5.5_skill.md",
+      "source": "SkillOpt/ckpt/spreadsheetbench/gpt5.5_skill.md",
+      "source_sha256": "82249a54bba13550aa87dcc84087728ebb176d753c95bc09e6b9c49f30942892",
+      "modified": false,
+      "release_sha256": "82249a54bba13550aa87dcc84087728ebb176d753c95bc09e6b9c49f30942892"
+    },
+    {
+      "path": "configs/_base_/default.yaml",
+      "source": "SkillOpt/configs/_base_/default.yaml",
+      "source_sha256": "d008b75a8ab1c70abfd77f678c3f4b84e9c3f6bd3392de072fa8adab7387f222",
+      "modified": false,
+      "release_sha256": "d008b75a8ab1c70abfd77f678c3f4b84e9c3f6bd3392de072fa8adab7387f222"
+    },
+    {
+      "path": "configs/alfworld/default.yaml",
+      "source": "SkillOpt/configs/alfworld/default.yaml",
+      "source_sha256": "823b0705e4ac26a6517b5ef51abe0f1935e4f60226caa519e34ed0e1087b097c",
+      "modified": false,
+      "release_sha256": "823b0705e4ac26a6517b5ef51abe0f1935e4f60226caa519e34ed0e1087b097c"
+    },
+    {
+      "path": "configs/alfworld/pro_eval.yaml",
+      "source": "SkillOpt/configs/alfworld/pro_eval.yaml",
+      "source_sha256": "efdce41c396da773f20e2c2678e9821a6bbfecdf8636a676a591937faaeb2162",
+      "modified": false,
+      "release_sha256": "efdce41c396da773f20e2c2678e9821a6bbfecdf8636a676a591937faaeb2162"
+    },
+    {
+      "path": "configs/alfworld/pro_eval_fullhist.yaml",
+      "source": "SkillOpt/configs/alfworld/pro_eval_fullhist.yaml",
+      "source_sha256": "4c43d6cf08fdad6958e8603acf836323c3ed240fad6fdad6936c2b73309bed05",
+      "modified": false,
+      "release_sha256": "4c43d6cf08fdad6958e8603acf836323c3ed240fad6fdad6936c2b73309bed05"
+    },
+    {
+      "path": "configs/alfworld_jev_ctrl/combo6_2.yaml",
+      "source": "SkillOpt/configs/alfworld_jev_ctrl/combo6_2.yaml",
+      "source_sha256": "7a7b88d80c3a7fe4ad8e6b8e3f2c496aeed52b91d226a22168538ca35230b148",
+      "modified": false,
+      "release_sha256": "7a7b88d80c3a7fe4ad8e6b8e3f2c496aeed52b91d226a22168538ca35230b148"
+    },
+    {
+      "path": "configs/alfworld_jev_ctrl/combo6_2_9.yaml",
+      "source": "SkillOpt/configs/alfworld_jev_ctrl/combo6_2_9.yaml",
+      "source_sha256": "6402bd1f4f60907a08d205d8b2ea13b6d881ef60fa9b7f9d7ac04f7846d9702e",
+      "modified": false,
+      "release_sha256": "6402bd1f4f60907a08d205d8b2ea13b6d881ef60fa9b7f9d7ac04f7846d9702e"
+    },
+    {
+      "path": "configs/alfworld_jev_ctrl/combo6_7.yaml",
+      "source": "SkillOpt/configs/alfworld_jev_ctrl/combo6_7.yaml",
+      "source_sha256": "5372031bf440fc50ff27eac0d2a6d0d0c9c4cbafe4ab1ad2b45a4b115467d265",
+      "modified": false,
+      "release_sha256": "5372031bf440fc50ff27eac0d2a6d0d0c9c4cbafe4ab1ad2b45a4b115467d265"
+    },
+    {
+      "path": "configs/alfworld_jev_ctrl/default.yaml",
+      "source": "SkillOpt/configs/alfworld_jev_ctrl/default.yaml",
+      "source_sha256": "c5d2160b04f0cfee5aed621eb51b475a289853e8f846f19fec69da10fc6bc3c8",
+      "modified": false,
+      "release_sha256": "c5d2160b04f0cfee5aed621eb51b475a289853e8f846f19fec69da10fc6bc3c8"
+    },
+    {
+      "path": "configs/alfworld_jev_ctrl/fail9.yaml",
+      "source": "SkillOpt/configs/alfworld_jev_ctrl/fail9.yaml",
+      "source_sha256": "4c25253fd28047a760daff8a5f050dd61726c410a2db8b495bd03e64a594917d",
+      "modified": false,
+      "release_sha256": "4c25253fd28047a760daff8a5f050dd61726c410a2db8b495bd03e64a594917d"
+    },
+    {
+      "path": "configs/alfworld_jev_ctrl/hold2.yaml",
+      "source": "SkillOpt/configs/alfworld_jev_ctrl/hold2.yaml",
+      "source_sha256": "abdb4110d3f87ec246edea5b6a5ea15d2d2ec973a86bf5b4a5f264e78712022b",
+      "modified": false,
+      "release_sha256": "abdb4110d3f87ec246edea5b6a5ea15d2d2ec973a86bf5b4a5f264e78712022b"
+    },
+    {
+      "path": "configs/alfworld_jev_ctrl/pickup7.yaml",
+      "source": "SkillOpt/configs/alfworld_jev_ctrl/pickup7.yaml",
+      "source_sha256": "15375ed6aa3a3d10669622e814af641755cd2df3cfbac7a9a4d82904b9b8ba87",
+      "modified": false,
+      "release_sha256": "15375ed6aa3a3d10669622e814af641755cd2df3cfbac7a9a4d82904b9b8ba87"
+    },
+    {
+      "path": "configs/alfworld_jev_ctrl/tasktype3.yaml",
+      "source": "SkillOpt/configs/alfworld_jev_ctrl/tasktype3.yaml",
+      "source_sha256": "12b931421fd56552fd60966c7996bb664e4ca76635de9886c4e9444db9959cb8",
+      "modified": false,
+      "release_sha256": "12b931421fd56552fd60966c7996bb664e4ca76635de9886c4e9444db9959cb8"
+    },
+    {
+      "path": "configs/officeqa/default.yaml",
+      "source": "SkillOpt/configs/officeqa/default.yaml",
+      "source_sha256": "2345a08a0aa3b205032439de4f5b429b02d657b76442df34030b7850807aaa61",
+      "modified": true,
+      "release_sha256": "d0721adb41b565a2afe6ef07a164ead7b835f62a6d79cce5b0ec50cf3be61fbe"
+    },
+    {
+      "path": "configs/officeqa/pro_eval.yaml",
+      "source": "SkillOpt/configs/officeqa/pro_eval.yaml",
+      "source_sha256": "ab1e3d54da92a080fbe2c2a4dc8414ad7ff4c642b12611e4bf4017da838c87c6",
+      "modified": false,
+      "release_sha256": "ab1e3d54da92a080fbe2c2a4dc8414ad7ff4c642b12611e4bf4017da838c87c6"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/attribution_code_only.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/attribution_code_only.yaml",
+      "source_sha256": "97a42c907c16f7937d0aa9fb72121af945d8d78476a77b0f88d7b8f1dcd4b837",
+      "modified": false,
+      "release_sha256": "97a42c907c16f7937d0aa9fb72121af945d8d78476a77b0f88d7b8f1dcd4b837"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/attribution_control.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/attribution_control.yaml",
+      "source_sha256": "3902fbcf0e342f2fc3cd83adef93a831cdffbc14c69bce6771ce5fbc72438d12",
+      "modified": false,
+      "release_sha256": "3902fbcf0e342f2fc3cd83adef93a831cdffbc14c69bce6771ce5fbc72438d12"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/attribution_jev.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/attribution_jev.yaml",
+      "source_sha256": "89060c4ee8ff63a03fb3ede1bbe4823db7121396d82d931c4dd588d63b3575cb",
+      "modified": false,
+      "release_sha256": "89060c4ee8ff63a03fb3ede1bbe4823db7121396d82d931c4dd588d63b3575cb"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/attribution_llm.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/attribution_llm.yaml",
+      "source_sha256": "37ac1409ab6ff5071bcd31bf6c9e042600b14fd668bb67e0c03ee02e51eaed5f",
+      "modified": false,
+      "release_sha256": "37ac1409ab6ff5071bcd31bf6c9e042600b14fd668bb67e0c03ee02e51eaed5f"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/combo3_8.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/combo3_8.yaml",
+      "source_sha256": "8f49e4b54fc04b0fa967c4ebe6ba960c5db983d35ea66f9a5c2c42cfdce458cc",
+      "modified": false,
+      "release_sha256": "8f49e4b54fc04b0fa967c4ebe6ba960c5db983d35ea66f9a5c2c42cfdce458cc"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/combo7_6_8.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/combo7_6_8.yaml",
+      "source_sha256": "374448c012abcdb250b68a8a4950f027839154ee3688245b7e9014512686779a",
+      "modified": false,
+      "release_sha256": "374448c012abcdb250b68a8a4950f027839154ee3688245b7e9014512686779a"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/combo7_8.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/combo7_8.yaml",
+      "source_sha256": "199ec5b8c3b3711112d1ca96286a29803494b96c172375f0a50641ee98d733c8",
+      "modified": false,
+      "release_sha256": "199ec5b8c3b3711112d1ca96286a29803494b96c172375f0a50641ee98d733c8"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/default.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/default.yaml",
+      "source_sha256": "a7c2093e0fcf371a2b032d9f485d10c6c83b37cf48a868644598064012280462",
+      "modified": false,
+      "release_sha256": "a7c2093e0fcf371a2b032d9f485d10c6c83b37cf48a868644598064012280462"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/no_jev.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/no_jev.yaml",
+      "source_sha256": "3bd5a7138babba600fdd6b0e88dc36e9fa7ed3705cd0031556873c79bc0ad4a9",
+      "modified": false,
+      "release_sha256": "3bd5a7138babba600fdd6b0e88dc36e9fa7ed3705cd0031556873c79bc0ad4a9"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/point10.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/point10.yaml",
+      "source_sha256": "d43d258ae59ea390925bf4ddf8188cc2f6c535e651cfaa0779cc289ae2cc4eac",
+      "modified": false,
+      "release_sha256": "d43d258ae59ea390925bf4ddf8188cc2f6c535e651cfaa0779cc289ae2cc4eac"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/point3.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/point3.yaml",
+      "source_sha256": "1ae4df7880d0136a4d8bb2290e80ce2b8951c51a5ce560eeab295d5226f70375",
+      "modified": false,
+      "release_sha256": "1ae4df7880d0136a4d8bb2290e80ce2b8951c51a5ce560eeab295d5226f70375"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/point6.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/point6.yaml",
+      "source_sha256": "0f072760f4f8653b80bab91243c6b04d4cb9a79fa19a52a2f9e9fed2cc04285f",
+      "modified": false,
+      "release_sha256": "0f072760f4f8653b80bab91243c6b04d4cb9a79fa19a52a2f9e9fed2cc04285f"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/point7.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/point7.yaml",
+      "source_sha256": "f2e57d5da5501d3d5aa8b42d71fea0ff37d84c2e68de9e5c16c8e39f9a83dab3",
+      "modified": false,
+      "release_sha256": "f2e57d5da5501d3d5aa8b42d71fea0ff37d84c2e68de9e5c16c8e39f9a83dab3"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/point8.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/point8.yaml",
+      "source_sha256": "58816d27087582d17f7edfb283c0f74e4b3f69776d79f8cbd6e497134742e4e7",
+      "modified": false,
+      "release_sha256": "58816d27087582d17f7edfb283c0f74e4b3f69776d79f8cbd6e497134742e4e7"
+    },
+    {
+      "path": "configs/officeqa_jev_ctrl/point9.yaml",
+      "source": "SkillOpt/configs/officeqa_jev_ctrl/point9.yaml",
+      "source_sha256": "71edee51dcb1bbd52cc67c6e463077ada84c3f8dbf86f8f3e7218cde276ffcd1",
+      "modified": false,
+      "release_sha256": "71edee51dcb1bbd52cc67c6e463077ada84c3f8dbf86f8f3e7218cde276ffcd1"
+    },
+    {
+      "path": "configs/spreadsheet_jev_ctrl/combo6_8_react.yaml",
+      "source": "SkillOpt/configs/spreadsheet_jev_ctrl/combo6_8_react.yaml",
+      "source_sha256": "283536b0dbb35c6216a6e09e4f569b871b5d0593058376b220fd333acc0304a9",
+      "modified": false,
+      "release_sha256": "283536b0dbb35c6216a6e09e4f569b871b5d0593058376b220fd333acc0304a9"
+    },
+    {
+      "path": "configs/spreadsheet_jev_ctrl/combo7_8_react.yaml",
+      "source": "SkillOpt/configs/spreadsheet_jev_ctrl/combo7_8_react.yaml",
+      "source_sha256": "e93cd29615d63bf80e786fecae296b15e45ed90f078efa6b684d210cafca023b",
+      "modified": false,
+      "release_sha256": "e93cd29615d63bf80e786fecae296b15e45ed90f078efa6b684d210cafca023b"
+    },
+    {
+      "path": "configs/spreadsheet_jev_ctrl/gate8_code.yaml",
+      "source": "SkillOpt/configs/spreadsheet_jev_ctrl/gate8_code.yaml",
+      "source_sha256": "fcfe04c26feb2dfcdb4e37c27350aef841552117ceefb667d542c0b2e86d118f",
+      "modified": false,
+      "release_sha256": "fcfe04c26feb2dfcdb4e37c27350aef841552117ceefb667d542c0b2e86d118f"
+    },
+    {
+      "path": "configs/spreadsheet_jev_ctrl/gate8_jev.yaml",
+      "source": "SkillOpt/configs/spreadsheet_jev_ctrl/gate8_jev.yaml",
+      "source_sha256": "a32549908a236d1bbc2c8e117783479d2eaa7cc9cb95fe2a286c0b248d33560f",
+      "modified": false,
+      "release_sha256": "a32549908a236d1bbc2c8e117783479d2eaa7cc9cb95fe2a286c0b248d33560f"
+    },
+    {
+      "path": "configs/spreadsheet_jev_ctrl/gate8_llm.yaml",
+      "source": "SkillOpt/configs/spreadsheet_jev_ctrl/gate8_llm.yaml",
+      "source_sha256": "4e49ce34166fd5610ff2b01ade4efa88c8951ab351da4043f10041941d5b429a",
+      "modified": false,
+      "release_sha256": "4e49ce34166fd5610ff2b01ade4efa88c8951ab351da4043f10041941d5b429a"
+    },
+    {
+      "path": "configs/spreadsheet_jev_ctrl/interpret3_jev.yaml",
+      "source": "SkillOpt/configs/spreadsheet_jev_ctrl/interpret3_jev.yaml",
+      "source_sha256": "034a3366c182687b449e2b9b22cf9270808b69d1e5353684a222e4251ab3b64f",
+      "modified": false,
+      "release_sha256": "034a3366c182687b449e2b9b22cf9270808b69d1e5353684a222e4251ab3b64f"
+    },
+    {
+      "path": "configs/spreadsheet_jev_ctrl/probe6_jev.yaml",
+      "source": "SkillOpt/configs/spreadsheet_jev_ctrl/probe6_jev.yaml",
+      "source_sha256": "0515e762c02fa1a420b56c688f255a34883ee6a7b6caaefd1d5da6d6d72ea1f3",
+      "modified": false,
+      "release_sha256": "0515e762c02fa1a420b56c688f255a34883ee6a7b6caaefd1d5da6d6d72ea1f3"
+    },
+    {
+      "path": "configs/spreadsheet_jev_ctrl/sufficiency7_jev.yaml",
+      "source": "SkillOpt/configs/spreadsheet_jev_ctrl/sufficiency7_jev.yaml",
+      "source_sha256": "830d71333a73cc4933e4fcb2672c56b2b5b730a34a9e088ddbf6127cba98d04b",
+      "modified": false,
+      "release_sha256": "830d71333a73cc4933e4fcb2672c56b2b5b730a34a9e088ddbf6127cba98d04b"
+    },
+    {
+      "path": "configs/spreadsheet_jev_ctrl/verify8_react_jev.yaml",
+      "source": "SkillOpt/configs/spreadsheet_jev_ctrl/verify8_react_jev.yaml",
+      "source_sha256": "307019b0330b59bdc63a0d93ccdca1f560d5f15018f951347ba8b5fe8977f53c",
+      "modified": false,
+      "release_sha256": "307019b0330b59bdc63a0d93ccdca1f560d5f15018f951347ba8b5fe8977f53c"
+    },
+    {
+      "path": "configs/spreadsheet_jev_ctrl/verify8_react_llm.yaml",
+      "source": "SkillOpt/configs/spreadsheet_jev_ctrl/verify8_react_llm.yaml",
+      "source_sha256": "cf236483d402baf2cdea9624cb275c28109e4bffee79b77757dbf4a6f47ca35b",
+      "modified": false,
+      "release_sha256": "cf236483d402baf2cdea9624cb275c28109e4bffee79b77757dbf4a6f47ca35b"
+    },
+    {
+      "path": "configs/spreadsheetbench/default.yaml",
+      "source": "SkillOpt/configs/spreadsheetbench/default.yaml",
+      "source_sha256": "4cce24962a200958d584a2b4ca040bc19f0b87c46e970e4f9b0628d3d5f2037d",
+      "modified": false,
+      "release_sha256": "4cce24962a200958d584a2b4ca040bc19f0b87c46e970e4f9b0628d3d5f2037d"
+    },
+    {
+      "path": "configs/spreadsheetbench/pro_eval.yaml",
+      "source": "SkillOpt/configs/spreadsheetbench/pro_eval.yaml",
+      "source_sha256": "c6fd74f2077865a7090f1139119ff0d3eeff2933d4a4c456a61cc1718dd4e1cc",
+      "modified": false,
+      "release_sha256": "c6fd74f2077865a7090f1139119ff0d3eeff2933d4a4c456a61cc1718dd4e1cc"
+    },
+    {
+      "path": "configs/spreadsheetbench/pro_eval_react.yaml",
+      "source": "SkillOpt/configs/spreadsheetbench/pro_eval_react.yaml",
+      "source_sha256": "0c581d7f62e66b651ec286faa49a47ab8fa9fca9855389a3c6a774f49822cc6f",
+      "modified": false,
+      "release_sha256": "0c581d7f62e66b651ec286faa49a47ab8fa9fca9855389a3c6a774f49822cc6f"
+    },
+    {
+      "path": "data/alfworld_path_split/test/items.json",
+      "source": "SkillOpt/data/alfworld_path_split/test/items.json",
+      "source_sha256": "34fc9439b0555e9bea76e2a7d1947953250e5a0cd9363d75ea64c2605ac0c33e",
+      "modified": false,
+      "release_sha256": "34fc9439b0555e9bea76e2a7d1947953250e5a0cd9363d75ea64c2605ac0c33e"
+    },
+    {
+      "path": "data/alfworld_path_split/train/items.json",
+      "source": "SkillOpt/data/alfworld_path_split/train/items.json",
+      "source_sha256": "76dc1f738fafc9c3c0dae606eb9434b1e1a34b814874e4d791242f9ec90e6378",
+      "modified": false,
+      "release_sha256": "76dc1f738fafc9c3c0dae606eb9434b1e1a34b814874e4d791242f9ec90e6378"
+    },
+    {
+      "path": "data/alfworld_path_split/val/items.json",
+      "source": "SkillOpt/data/alfworld_path_split/val/items.json",
+      "source_sha256": "1533c56bd98577314a2ed12daffb9be4c1e1de2b052b61d0093b865b753da3f9",
+      "modified": false,
+      "release_sha256": "1533c56bd98577314a2ed12daffb9be4c1e1de2b052b61d0093b865b753da3f9"
+    },
+    {
+      "path": "data/spreadsheetbench_id_split/test/items.json",
+      "source": "SkillOpt/data/spreadsheetbench_id_split/test/items.json",
+      "source_sha256": "6fc4269f4887208d8edd64a256e9cd6ebec0027daca483c4c98d8de4c800caf9",
+      "modified": false,
+      "release_sha256": "6fc4269f4887208d8edd64a256e9cd6ebec0027daca483c4c98d8de4c800caf9"
+    },
+    {
+      "path": "data/spreadsheetbench_id_split/train/items.json",
+      "source": "SkillOpt/data/spreadsheetbench_id_split/train/items.json",
+      "source_sha256": "e46cf20e900250d0efd2e1a11d22d34a05f9352e3c5b5faa43eccf7592c69694",
+      "modified": false,
+      "release_sha256": "e46cf20e900250d0efd2e1a11d22d34a05f9352e3c5b5faa43eccf7592c69694"
+    },
+    {
+      "path": "data/spreadsheetbench_id_split/val/items.json",
+      "source": "SkillOpt/data/spreadsheetbench_id_split/val/items.json",
+      "source_sha256": "352386755d583fab3141eed82177e1b57c13d5ee89101ed806c0f8ad4beec034",
+      "modified": false,
+      "release_sha256": "352386755d583fab3141eed82177e1b57c13d5ee89101ed806c0f8ad4beec034"
+    },
+    {
+      "path": "scripts/__init__.py",
+      "source": "SkillOpt/scripts/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified": false,
+      "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/analyze_spreadsheet_jev.py",
+      "source": "SkillOpt/scripts/analyze_spreadsheet_jev.py",
+      "source_sha256": "8b787985838dae7090d8fe17f57f9a39e714ad91ff0bd0df31ef536eee82afb7",
+      "modified": false,
+      "release_sha256": "8b787985838dae7090d8fe17f57f9a39e714ad91ff0bd0df31ef536eee82afb7"
+    },
+    {
+      "path": "scripts/eval_only.py",
+      "source": "SkillOpt/scripts/eval_only.py",
+      "source_sha256": "a8c6ca23f9cfebc7e4275fa4d098a37fcb9703b388be62e35da43536a5c0e456",
+      "modified": true,
+      "release_sha256": "6c00f69430e5d59807d55d0e220c6864cc3059dc067af83a7d4140232c03f6bf"
+    },
+    {
+      "path": "scripts/materialize_officeqa_pro.py",
+      "source": "SkillOpt/scripts/materialize_officeqa_pro.py",
+      "source_sha256": "fa3ac9684241b95c0adc8482432d9e36ef06dd1fbef971a30ad38332b40f7e48",
+      "modified": false,
+      "release_sha256": "fa3ac9684241b95c0adc8482432d9e36ef06dd1fbef971a30ad38332b40f7e48"
+    },
+    {
+      "path": "scripts/summarize_alfworld_jev.py",
+      "source": "SkillOpt/scripts/summarize_alfworld_jev.py",
+      "source_sha256": "eb087bd5d83cb257e0849ae1a14194128961146163c44600003ce2aabb674722",
+      "modified": false,
+      "release_sha256": "eb087bd5d83cb257e0849ae1a14194128961146163c44600003ce2aabb674722"
+    },
+    {
+      "path": "scripts/summarize_officeqa_jev.py",
+      "source": "SkillOpt/scripts/summarize_officeqa_jev.py",
+      "source_sha256": "3ee73a8a00a68239bce541e6229cfbf7c22c37ee060f5c8984347c837e5485c6",
+      "modified": false,
+      "release_sha256": "3ee73a8a00a68239bce541e6229cfbf7c22c37ee060f5c8984347c837e5485c6"
+    },
+    {
+      "path": "skillopt/__init__.py",
+      "source": "SkillOpt/skillopt/__init__.py",
+      "source_sha256": "acde34f209004e93450198fbcc4cf5f161e5079c53e5e38492d934e42347995c",
+      "modified": false,
+      "release_sha256": "acde34f209004e93450198fbcc4cf5f161e5079c53e5e38492d934e42347995c"
+    },
+    {
+      "path": "skillopt/config.py",
+      "source": "SkillOpt/skillopt/config.py",
+      "source_sha256": "f644943f4474c98df82695d1e48a217aaa8b2ce3ad54b401723cadef49e69e25",
+      "modified": false,
+      "release_sha256": "f644943f4474c98df82695d1e48a217aaa8b2ce3ad54b401723cadef49e69e25"
+    },
+    {
+      "path": "skillopt/datasets/__init__.py",
+      "source": "SkillOpt/skillopt/datasets/__init__.py",
+      "source_sha256": "39a907e5207f3daa2477a4b3f9b01395fbadd43918f22ecdb8d4c132958467e7",
+      "modified": false,
+      "release_sha256": "39a907e5207f3daa2477a4b3f9b01395fbadd43918f22ecdb8d4c132958467e7"
+    },
+    {
+      "path": "skillopt/datasets/base.py",
+      "source": "SkillOpt/skillopt/datasets/base.py",
+      "source_sha256": "82a68f80271fadb4947f49b81a27cf03af08af61ed85d5326381a7955d0da48b",
+      "modified": false,
+      "release_sha256": "82a68f80271fadb4947f49b81a27cf03af08af61ed85d5326381a7955d0da48b"
+    },
+    {
+      "path": "skillopt/envs/__init__.py",
+      "source": "SkillOpt/skillopt/envs/__init__.py",
+      "source_sha256": "a3e66f90175f614a239a4f1264569cefdc6f8c7c62f4204986119d9c8f605621",
+      "modified": false,
+      "release_sha256": "a3e66f90175f614a239a4f1264569cefdc6f8c7c62f4204986119d9c8f605621"
+    },
+    {
+      "path": "skillopt/envs/alfworld/__init__.py",
+      "source": "SkillOpt/skillopt/envs/alfworld/__init__.py",
+      "source_sha256": "9338a5fbfeb5e983b39feae2c00858cfef2146e8b6fcc977dd86ce0060aa9c9d",
+      "modified": false,
+      "release_sha256": "9338a5fbfeb5e983b39feae2c00858cfef2146e8b6fcc977dd86ce0060aa9c9d"
+    },
+    {
+      "path": "skillopt/envs/alfworld/adapter.py",
+      "source": "SkillOpt/skillopt/envs/alfworld/adapter.py",
+      "source_sha256": "eab506c974438954d96ec8247fea95806336ab70b42f81f68e079dc84bc67522",
+      "modified": false,
+      "release_sha256": "eab506c974438954d96ec8247fea95806336ab70b42f81f68e079dc84bc67522"
+    },
+    {
+      "path": "skillopt/envs/alfworld/dataloader.py",
+      "source": "SkillOpt/skillopt/envs/alfworld/dataloader.py",
+      "source_sha256": "3dff2eb535576c109c770d5a90a7a6e9d9442bd15c8035ff77a3f942766ecb7b",
+      "modified": false,
+      "release_sha256": "3dff2eb535576c109c770d5a90a7a6e9d9442bd15c8035ff77a3f942766ecb7b"
+    },
+    {
+      "path": "skillopt/envs/alfworld/metrics.py",
+      "source": "SkillOpt/skillopt/envs/alfworld/metrics.py",
+      "source_sha256": "5c4a4f6836370401bc955db7835291e486ed93752248720ae7f1330a271f3c65",
+      "modified": false,
+      "release_sha256": "5c4a4f6836370401bc955db7835291e486ed93752248720ae7f1330a271f3c65"
+    },
+    {
+      "path": "skillopt/envs/alfworld/prompts/analyst_error.md",
+      "source": "SkillOpt/skillopt/envs/alfworld/prompts/analyst_error.md",
+      "source_sha256": "b8747f41bf2b9535b852e93b74eda268ff260591b982e82c4f068e9cab4c3b8c",
+      "modified": false,
+      "release_sha256": "b8747f41bf2b9535b852e93b74eda268ff260591b982e82c4f068e9cab4c3b8c"
+    },
+    {
+      "path": "skillopt/envs/alfworld/prompts/analyst_success.md",
+      "source": "SkillOpt/skillopt/envs/alfworld/prompts/analyst_success.md",
+      "source_sha256": "1cf47b94ecca52109cbe813f7f35661c4f6ff5db1067c944a3c2e2d2467501b6",
+      "modified": false,
+      "release_sha256": "1cf47b94ecca52109cbe813f7f35661c4f6ff5db1067c944a3c2e2d2467501b6"
+    },
+    {
+      "path": "skillopt/envs/alfworld/prompts/rollout_no_history.md",
+      "source": "SkillOpt/skillopt/envs/alfworld/prompts/rollout_no_history.md",
+      "source_sha256": "fcf6fe7a561729ccc4581697f5c8ad5986c150e56e32d761bad944b2fc9da614",
+      "modified": false,
+      "release_sha256": "fcf6fe7a561729ccc4581697f5c8ad5986c150e56e32d761bad944b2fc9da614"
+    },
+    {
+      "path": "skillopt/envs/alfworld/prompts/rollout_with_history.md",
+      "source": "SkillOpt/skillopt/envs/alfworld/prompts/rollout_with_history.md",
+      "source_sha256": "7b17c85e102f3e49400df99bd3f333337827df9441abd873926a566ad9858027",
+      "modified": false,
+      "release_sha256": "7b17c85e102f3e49400df99bd3f333337827df9441abd873926a566ad9858027"
+    },
+    {
+      "path": "skillopt/envs/alfworld/prompts/rollout_with_memory.md",
+      "source": "SkillOpt/skillopt/envs/alfworld/prompts/rollout_with_memory.md",
+      "source_sha256": "74ff72a6e78d0feab1edd3295b5c7fe430f27c7d0d462871779784b008d16f92",
+      "modified": false,
+      "release_sha256": "74ff72a6e78d0feab1edd3295b5c7fe430f27c7d0d462871779784b008d16f92"
+    },
+    {
+      "path": "skillopt/envs/alfworld/reflect.py",
+      "source": "SkillOpt/skillopt/envs/alfworld/reflect.py",
+      "source_sha256": "1dc783ea375e1d8e513a53e7007df3cbc4dae7c1ef8cc2994f843b5e560b1f88",
+      "modified": false,
+      "release_sha256": "1dc783ea375e1d8e513a53e7007df3cbc4dae7c1ef8cc2994f843b5e560b1f88"
+    },
+    {
+      "path": "skillopt/envs/alfworld/rollout.py",
+      "source": "SkillOpt/skillopt/envs/alfworld/rollout.py",
+      "source_sha256": "5b121fab9299bf6f82ac6ff03b75acbc35b189d2c6d5369efce1461173b7742f",
+      "modified": false,
+      "release_sha256": "5b121fab9299bf6f82ac6ff03b75acbc35b189d2c6d5369efce1461173b7742f"
+    },
+    {
+      "path": "skillopt/envs/alfworld/skills/initial.md",
+      "source": "SkillOpt/skillopt/envs/alfworld/skills/initial.md",
+      "source_sha256": "01bd29e825b81715e7b592e135a9a9d6d0f812a5e84dcd56b51cc1075247f941",
+      "modified": false,
+      "release_sha256": "01bd29e825b81715e7b592e135a9a9d6d0f812a5e84dcd56b51cc1075247f941"
+    },
+    {
+      "path": "skillopt/envs/alfworld/vendor/__init__.py",
+      "source": "SkillOpt/skillopt/envs/alfworld/vendor/__init__.py",
+      "source_sha256": "4fe9aa8cca043c4587235d89b5e99b30b655227c08be51251347896c6d13f766",
+      "modified": false,
+      "release_sha256": "4fe9aa8cca043c4587235d89b5e99b30b655227c08be51251347896c6d13f766"
+    },
+    {
+      "path": "skillopt/envs/alfworld/vendor/alfworld_envs.py",
+      "source": "SkillOpt/skillopt/envs/alfworld/vendor/alfworld_envs.py",
+      "source_sha256": "abf75595e9af8d673d136d2f83484f185e10ee38eaaee276985c7483787df179",
+      "modified": false,
+      "release_sha256": "abf75595e9af8d673d136d2f83484f185e10ee38eaaee276985c7483787df179"
+    },
+    {
+      "path": "skillopt/envs/alfworld/vendor/alfworld_projection.py",
+      "source": "SkillOpt/skillopt/envs/alfworld/vendor/alfworld_projection.py",
+      "source_sha256": "b4a6fe296a09fedea023c5f820b89e36acc39fe38de47f2542da01d270fed155",
+      "modified": false,
+      "release_sha256": "b4a6fe296a09fedea023c5f820b89e36acc39fe38de47f2542da01d270fed155"
+    },
+    {
+      "path": "skillopt/envs/alfworld/vendor/alfworld_prompts.py",
+      "source": "SkillOpt/skillopt/envs/alfworld/vendor/alfworld_prompts.py",
+      "source_sha256": "5356d37f2c0b141b8cf80e16882584c9470e6f0453a8cd401b1094769e680a87",
+      "modified": false,
+      "release_sha256": "5356d37f2c0b141b8cf80e16882584c9470e6f0453a8cd401b1094769e680a87"
+    },
+    {
+      "path": "skillopt/envs/alfworld/vendor/config_tw.yaml",
+      "source": "SkillOpt/skillopt/envs/alfworld/vendor/config_tw.yaml",
+      "source_sha256": "a33f87ab43253ea602f93c9a0b176771a8ae16a34cd953130e45fc03700f1f49",
+      "modified": false,
+      "release_sha256": "a33f87ab43253ea602f93c9a0b176771a8ae16a34cd953130e45fc03700f1f49"
+    },
+    {
+      "path": "skillopt/envs/alfworld/vendor/env_base.py",
+      "source": "SkillOpt/skillopt/envs/alfworld/vendor/env_base.py",
+      "source_sha256": "1d2b23d7b9dcc9fda2c7ccb1680a671cf8ffeb7a5b8a15c0b08847a609613e82",
+      "modified": false,
+      "release_sha256": "1d2b23d7b9dcc9fda2c7ccb1680a671cf8ffeb7a5b8a15c0b08847a609613e82"
+    },
+    {
+      "path": "skillopt/envs/alfworld/vendor/env_manager.py",
+      "source": "SkillOpt/skillopt/envs/alfworld/vendor/env_manager.py",
+      "source_sha256": "f20a9b34cc365b985ea0b08fd5ead5fe2d843b796f9eec6a7f988840d9f26b9a",
+      "modified": false,
+      "release_sha256": "f20a9b34cc365b985ea0b08fd5ead5fe2d843b796f9eec6a7f988840d9f26b9a"
+    },
+    {
+      "path": "skillopt/envs/alfworld/vendor/memory.py",
+      "source": "SkillOpt/skillopt/envs/alfworld/vendor/memory.py",
+      "source_sha256": "16cab09411702c5d885387a5921f6ae3dfdb9bc277057e4fb3c2efac48638e33",
+      "modified": false,
+      "release_sha256": "16cab09411702c5d885387a5921f6ae3dfdb9bc277057e4fb3c2efac48638e33"
+    },
+    {
+      "path": "skillopt/envs/alfworld_jev_ctrl/__init__.py",
+      "source": "SkillOpt/skillopt/envs/alfworld_jev_ctrl/__init__.py",
+      "source_sha256": "631ae0bdc9abbb74cd3babf1fa88d469a52d716f3be48166d8626d3d64349ab8",
+      "modified": false,
+      "release_sha256": "631ae0bdc9abbb74cd3babf1fa88d469a52d716f3be48166d8626d3d64349ab8"
+    },
+    {
+      "path": "skillopt/envs/alfworld_jev_ctrl/adapter.py",
+      "source": "SkillOpt/skillopt/envs/alfworld_jev_ctrl/adapter.py",
+      "source_sha256": "7f6f66f50bf89ea185808a5458e15db68b11180a387aa67bfe1ac7e47358e2ce",
+      "modified": false,
+      "release_sha256": "7f6f66f50bf89ea185808a5458e15db68b11180a387aa67bfe1ac7e47358e2ce"
+    },
+    {
+      "path": "skillopt/envs/alfworld_jev_ctrl/controller.py",
+      "source": "SkillOpt/skillopt/envs/alfworld_jev_ctrl/controller.py",
+      "source_sha256": "3d3f7c5bc5d531aacae6802096615888b5c257edaa58859d9daed74517eed126",
+      "modified": false,
+      "release_sha256": "3d3f7c5bc5d531aacae6802096615888b5c257edaa58859d9daed74517eed126"
+    },
+    {
+      "path": "skillopt/envs/base.py",
+      "source": "SkillOpt/skillopt/envs/base.py",
+      "source_sha256": "ea8c650e8bce460be047a03183cf17fbc49b436345cd1b1484093f763c6c64d7",
+      "modified": false,
+      "release_sha256": "ea8c650e8bce460be047a03183cf17fbc49b436345cd1b1484093f763c6c64d7"
+    },
+    {
+      "path": "skillopt/envs/officeqa/__init__.py",
+      "source": "SkillOpt/skillopt/envs/officeqa/__init__.py",
+      "source_sha256": "78a588eb690f26cd9e2bdeb6eac88ca5848c75a3758af073a777f020902b0f01",
+      "modified": false,
+      "release_sha256": "78a588eb690f26cd9e2bdeb6eac88ca5848c75a3758af073a777f020902b0f01"
+    },
+    {
+      "path": "skillopt/envs/officeqa/adapter.py",
+      "source": "SkillOpt/skillopt/envs/officeqa/adapter.py",
+      "source_sha256": "f6727efddcd125b470dfafcba21faff6b0bfede0434ec681924e88065d145eab",
+      "modified": false,
+      "release_sha256": "f6727efddcd125b470dfafcba21faff6b0bfede0434ec681924e88065d145eab"
+    },
+    {
+      "path": "skillopt/envs/officeqa/dataloader.py",
+      "source": "SkillOpt/skillopt/envs/officeqa/dataloader.py",
+      "source_sha256": "709c89c6708d698b24abbeee94841d6bc6202ffc65ce2253f5fdc16fc6e603bb",
+      "modified": false,
+      "release_sha256": "709c89c6708d698b24abbeee94841d6bc6202ffc65ce2253f5fdc16fc6e603bb"
+    },
+    {
+      "path": "skillopt/envs/officeqa/evaluator.py",
+      "source": "SkillOpt/skillopt/envs/officeqa/evaluator.py",
+      "source_sha256": "49dad2a2bdede9665541102fe47ca74ab2a0cc05ad84d2f8ca047f223c1b4aef",
+      "modified": false,
+      "release_sha256": "49dad2a2bdede9665541102fe47ca74ab2a0cc05ad84d2f8ca047f223c1b4aef"
+    },
+    {
+      "path": "skillopt/envs/officeqa/metrics.py",
+      "source": "SkillOpt/skillopt/envs/officeqa/metrics.py",
+      "source_sha256": "4bd7d9d64dd82eaec68d83dc9925475e70a4a05866d4ef645a895b0af87ea6aa",
+      "modified": false,
+      "release_sha256": "4bd7d9d64dd82eaec68d83dc9925475e70a4a05866d4ef645a895b0af87ea6aa"
+    },
+    {
+      "path": "skillopt/envs/officeqa/prompts/analyst_error.md",
+      "source": "SkillOpt/skillopt/envs/officeqa/prompts/analyst_error.md",
+      "source_sha256": "7e29d2009757776fe02e1d5278bd4f3aae541e15af47bbaadf71d34bfe92073e",
+      "modified": false,
+      "release_sha256": "7e29d2009757776fe02e1d5278bd4f3aae541e15af47bbaadf71d34bfe92073e"
+    },
+    {
+      "path": "skillopt/envs/officeqa/prompts/analyst_success.md",
+      "source": "SkillOpt/skillopt/envs/officeqa/prompts/analyst_success.md",
+      "source_sha256": "5569d91461e70e04eaa9e362b6cd0de1f95294b0cbf1f0ef00f923d2c9143195",
+      "modified": false,
+      "release_sha256": "5569d91461e70e04eaa9e362b6cd0de1f95294b0cbf1f0ef00f923d2c9143195"
+    },
+    {
+      "path": "skillopt/envs/officeqa/prompts/rollout_system.md",
+      "source": "SkillOpt/skillopt/envs/officeqa/prompts/rollout_system.md",
+      "source_sha256": "dccf88db96ad91011c1ffd49339b3312db30c7e5f26d92dd2123f81cd5ba49f0",
+      "modified": false,
+      "release_sha256": "dccf88db96ad91011c1ffd49339b3312db30c7e5f26d92dd2123f81cd5ba49f0"
+    },
+    {
+      "path": "skillopt/envs/officeqa/rollout.py",
+      "source": "SkillOpt/skillopt/envs/officeqa/rollout.py",
+      "source_sha256": "a3db8641b705f1aec8388631e82b689203401e02b02fdf49f5b07c2074959182",
+      "modified": false,
+      "release_sha256": "a3db8641b705f1aec8388631e82b689203401e02b02fdf49f5b07c2074959182"
+    },
+    {
+      "path": "skillopt/envs/officeqa/skills/initial.md",
+      "source": "SkillOpt/skillopt/envs/officeqa/skills/initial.md",
+      "source_sha256": "9d377d1c2906981be23fef1ce93e349f2b63f8f49a40d9368f191d95987b20ab",
+      "modified": false,
+      "release_sha256": "9d377d1c2906981be23fef1ce93e349f2b63f8f49a40d9368f191d95987b20ab"
+    },
+    {
+      "path": "skillopt/envs/officeqa/tool_runtime.py",
+      "source": "SkillOpt/skillopt/envs/officeqa/tool_runtime.py",
+      "source_sha256": "c94510816a4e8afdb1b1abd6c65a800d294f9c4b7bf2eb966f831b502227a4f4",
+      "modified": true,
+      "release_sha256": "4df7b3390ee86fd4757d4c61ed696c3f36e03b42bef1f5e434f6348da890ec44"
+    },
+    {
+      "path": "skillopt/envs/officeqa_jev_ctrl/__init__.py",
+      "source": "SkillOpt/skillopt/envs/officeqa_jev_ctrl/__init__.py",
+      "source_sha256": "d784152a3417e908494b0618993164525d157d48e3b2d3d73b678429fd3edc32",
+      "modified": false,
+      "release_sha256": "d784152a3417e908494b0618993164525d157d48e3b2d3d73b678429fd3edc32"
+    },
+    {
+      "path": "skillopt/envs/officeqa_jev_ctrl/adapter.py",
+      "source": "SkillOpt/skillopt/envs/officeqa_jev_ctrl/adapter.py",
+      "source_sha256": "4261a34f589397f36c2e9a588fb5952cdf3f50e54d600eb448f78e53211bed99",
+      "modified": false,
+      "release_sha256": "4261a34f589397f36c2e9a588fb5952cdf3f50e54d600eb448f78e53211bed99"
+    },
+    {
+      "path": "skillopt/envs/officeqa_jev_ctrl/controller.py",
+      "source": "SkillOpt/skillopt/envs/officeqa_jev_ctrl/controller.py",
+      "source_sha256": "c49112c4be1081c29a7783913cef22718f7e5933b858c2ca33613e282f83fe02",
+      "modified": false,
+      "release_sha256": "c49112c4be1081c29a7783913cef22718f7e5933b858c2ca33613e282f83fe02"
+    },
+    {
+      "path": "skillopt/envs/officeqa_jev_ctrl/rollout.py",
+      "source": "SkillOpt/skillopt/envs/officeqa_jev_ctrl/rollout.py",
+      "source_sha256": "675c75b34c21fe93d501f98eb6ab98e6728e0d115974345803656d0591d50175",
+      "modified": false,
+      "release_sha256": "675c75b34c21fe93d501f98eb6ab98e6728e0d115974345803656d0591d50175"
+    },
+    {
+      "path": "skillopt/envs/spreadsheet_jev_ctrl/__init__.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheet_jev_ctrl/__init__.py",
+      "source_sha256": "5929af7b9a0bedf76bfb6cdce1cbb089c83d236dd3958c90a7e3c350a57ab254",
+      "modified": false,
+      "release_sha256": "5929af7b9a0bedf76bfb6cdce1cbb089c83d236dd3958c90a7e3c350a57ab254"
+    },
+    {
+      "path": "skillopt/envs/spreadsheet_jev_ctrl/adapter.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheet_jev_ctrl/adapter.py",
+      "source_sha256": "767214542a505129c90b235fb62e35e8c8dc3c52b0ba0bd95e419526a8942d7f",
+      "modified": false,
+      "release_sha256": "767214542a505129c90b235fb62e35e8c8dc3c52b0ba0bd95e419526a8942d7f"
+    },
+    {
+      "path": "skillopt/envs/spreadsheet_jev_ctrl/gate.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheet_jev_ctrl/gate.py",
+      "source_sha256": "85a7c51c5d0ceb6604208ba5aa7fc7a1911d63616205519347bf941e9277fb37",
+      "modified": false,
+      "release_sha256": "85a7c51c5d0ceb6604208ba5aa7fc7a1911d63616205519347bf941e9277fb37"
+    },
+    {
+      "path": "skillopt/envs/spreadsheet_jev_ctrl/interpret.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheet_jev_ctrl/interpret.py",
+      "source_sha256": "776dd28bc0a2b994864c419b04920f0e8d1d8f6a9e4e4d2524174e2d49f10765",
+      "modified": false,
+      "release_sha256": "776dd28bc0a2b994864c419b04920f0e8d1d8f6a9e4e4d2524174e2d49f10765"
+    },
+    {
+      "path": "skillopt/envs/spreadsheet_jev_ctrl/probe.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheet_jev_ctrl/probe.py",
+      "source_sha256": "13d9bbc756bc0a35aefb26b1252ba81867b4981cfba52b4dff8165c3a54d928d",
+      "modified": false,
+      "release_sha256": "13d9bbc756bc0a35aefb26b1252ba81867b4981cfba52b4dff8165c3a54d928d"
+    },
+    {
+      "path": "skillopt/envs/spreadsheet_jev_ctrl/sufficiency.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheet_jev_ctrl/sufficiency.py",
+      "source_sha256": "5533707bab6df1f99d3389be324ab8a430ca761fbe232aaaafeb123493485c9c",
+      "modified": false,
+      "release_sha256": "5533707bab6df1f99d3389be324ab8a430ca761fbe232aaaafeb123493485c9c"
+    },
+    {
+      "path": "skillopt/envs/spreadsheet_jev_ctrl/verify.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheet_jev_ctrl/verify.py",
+      "source_sha256": "dff4e1b8ebae6d52132d0b88becdc276f1972770bc51b6f6d47e5927845eb9d6",
+      "modified": false,
+      "release_sha256": "dff4e1b8ebae6d52132d0b88becdc276f1972770bc51b6f6d47e5927845eb9d6"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/__init__.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/__init__.py",
+      "source_sha256": "bb65dbdcc0273c225958903cf9f5f9a441e5d1770b2875f80845e4d2df8f8837",
+      "modified": false,
+      "release_sha256": "bb65dbdcc0273c225958903cf9f5f9a441e5d1770b2875f80845e4d2df8f8837"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/adapter.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/adapter.py",
+      "source_sha256": "3e1521a0a6a134e3df70df1296ad9cab637d9d0d7574b17c374ba1c6a215003b",
+      "modified": false,
+      "release_sha256": "3e1521a0a6a134e3df70df1296ad9cab637d9d0d7574b17c374ba1c6a215003b"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/codegen_agent.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/codegen_agent.py",
+      "source_sha256": "79a6dede682e69bfb79ca270315fcb5eb4d0becaa5d1a0f23c022e930a199a56",
+      "modified": false,
+      "release_sha256": "79a6dede682e69bfb79ca270315fcb5eb4d0becaa5d1a0f23c022e930a199a56"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/dataloader.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/dataloader.py",
+      "source_sha256": "d5ab3731ba4430b52b71a49c1df355e32b0fe6ff62fc74ceb7a9b693c3e0957d",
+      "modified": false,
+      "release_sha256": "d5ab3731ba4430b52b71a49c1df355e32b0fe6ff62fc74ceb7a9b693c3e0957d"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/evaluator.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/evaluator.py",
+      "source_sha256": "341dd5a5e6109460fce41b336d78a897bd691159c5410a5fd98701de713dd162",
+      "modified": false,
+      "release_sha256": "341dd5a5e6109460fce41b336d78a897bd691159c5410a5fd98701de713dd162"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/executor.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/executor.py",
+      "source_sha256": "3be6906334547c10390ea8ea72f6c316ec0dcf4a24ebd1846bdf41bf8cd6bd60",
+      "modified": false,
+      "release_sha256": "3be6906334547c10390ea8ea72f6c316ec0dcf4a24ebd1846bdf41bf8cd6bd60"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/metrics.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/metrics.py",
+      "source_sha256": "90ade856941cd731044489d99f28acbad5285e33dc282b9740d1135a8f4b0290",
+      "modified": false,
+      "release_sha256": "90ade856941cd731044489d99f28acbad5285e33dc282b9740d1135a8f4b0290"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/prompts/analyst_error.md",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/prompts/analyst_error.md",
+      "source_sha256": "2e5aeb30856529ff39e40c84483a55971744f9c97fdb679b98e07bcebd668839",
+      "modified": false,
+      "release_sha256": "2e5aeb30856529ff39e40c84483a55971744f9c97fdb679b98e07bcebd668839"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/prompts/analyst_success.md",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/prompts/analyst_success.md",
+      "source_sha256": "6c71d691286275f8cf775a5517e16d705bd31d2b4bce6b4136b59a7a9ba3abf2",
+      "modified": false,
+      "release_sha256": "6c71d691286275f8cf775a5517e16d705bd31d2b4bce6b4136b59a7a9ba3abf2"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/prompts/codegen_system.md",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/prompts/codegen_system.md",
+      "source_sha256": "a8b561ebd38fc384035cd7e9210ad679e6f84ad581233f0d51a2086e96f690b4",
+      "modified": false,
+      "release_sha256": "a8b561ebd38fc384035cd7e9210ad679e6f84ad581233f0d51a2086e96f690b4"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/prompts/critical_rules.md",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/prompts/critical_rules.md",
+      "source_sha256": "47a0c80e670adbfe7dbe585fd1f2db8f7e5af999f274e3644c5fc80ad92ff8e2",
+      "modified": false,
+      "release_sha256": "47a0c80e670adbfe7dbe585fd1f2db8f7e5af999f274e3644c5fc80ad92ff8e2"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/prompts/react_system.md",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/prompts/react_system.md",
+      "source_sha256": "bbf77f997eadeb0beaec38db8fb96275d515fa1870b77b5e48bf021f59325e48",
+      "modified": false,
+      "release_sha256": "bbf77f997eadeb0beaec38db8fb96275d515fa1870b77b5e48bf021f59325e48"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/react_agent.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/react_agent.py",
+      "source_sha256": "636574ebbbfbce441cdd9fd9fb0502bf335afe074ee3bbdf0b85f225f44d9947",
+      "modified": false,
+      "release_sha256": "636574ebbbfbce441cdd9fd9fb0502bf335afe074ee3bbdf0b85f225f44d9947"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/reflect.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/reflect.py",
+      "source_sha256": "6f4c5ae1714f2f7478c43adc31258876a257c70996760aa1f7f39cf01c5a21a3",
+      "modified": false,
+      "release_sha256": "6f4c5ae1714f2f7478c43adc31258876a257c70996760aa1f7f39cf01c5a21a3"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/rollout.py",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/rollout.py",
+      "source_sha256": "b1efce373d5cd50b9515278fb0adff3bccb20520980c1ff1a51c6c6c71781d10",
+      "modified": false,
+      "release_sha256": "b1efce373d5cd50b9515278fb0adff3bccb20520980c1ff1a51c6c6c71781d10"
+    },
+    {
+      "path": "skillopt/envs/spreadsheetbench/skills/initial.md",
+      "source": "SkillOpt/skillopt/envs/spreadsheetbench/skills/initial.md",
+      "source_sha256": "5c49d03008aea2c7151b134da20f2258a746c7323b76f0e49ec2c1ea8c131f26",
+      "modified": false,
+      "release_sha256": "5c49d03008aea2c7151b134da20f2258a746c7323b76f0e49ec2c1ea8c131f26"
+    },
+    {
+      "path": "skillopt/model/__init__.py",
+      "source": "SkillOpt/skillopt/model/__init__.py",
+      "source_sha256": "d14352cd7b192854fafe89236216f897067e24bacacd29f464166a7034a4dd8d",
+      "modified": false,
+      "release_sha256": "d14352cd7b192854fafe89236216f897067e24bacacd29f464166a7034a4dd8d"
+    },
+    {
+      "path": "skillopt/model/azure_openai.py",
+      "source": "SkillOpt/skillopt/model/azure_openai.py",
+      "source_sha256": "0a726c842e4fafad169e0b7d8552624c9b071cde96512d80e29db4670cc6a12a",
+      "modified": false,
+      "release_sha256": "0a726c842e4fafad169e0b7d8552624c9b071cde96512d80e29db4670cc6a12a"
+    },
+    {
+      "path": "skillopt/model/backend_config.py",
+      "source": "SkillOpt/skillopt/model/backend_config.py",
+      "source_sha256": "623906322dc6495bb39881f455befe6f1463c0574d953882b7b1af535da44066",
+      "modified": false,
+      "release_sha256": "623906322dc6495bb39881f455befe6f1463c0574d953882b7b1af535da44066"
+    },
+    {
+      "path": "skillopt/model/claude_backend.py",
+      "source": "SkillOpt/skillopt/model/claude_backend.py",
+      "source_sha256": "a3aca64462c40376bb72abd7c7498a4645c57803afb4b912630c2f28c4174fc6",
+      "modified": false,
+      "release_sha256": "a3aca64462c40376bb72abd7c7498a4645c57803afb4b912630c2f28c4174fc6"
+    },
+    {
+      "path": "skillopt/model/claude_code_backend.py",
+      "source": "SkillOpt/skillopt/model/claude_code_backend.py",
+      "source_sha256": "e4ce7ee56cb85de3664079ea6e813240e8c681a72412cd7a5b181e3a090dae35",
+      "modified": false,
+      "release_sha256": "e4ce7ee56cb85de3664079ea6e813240e8c681a72412cd7a5b181e3a090dae35"
+    },
+    {
+      "path": "skillopt/model/codex_backend.py",
+      "source": "SkillOpt/skillopt/model/codex_backend.py",
+      "source_sha256": "9b55fae2ea02071d37b1cc23043f769c15ad33a2bfc055c464cf317d50d1d93a",
+      "modified": false,
+      "release_sha256": "9b55fae2ea02071d37b1cc23043f769c15ad33a2bfc055c464cf317d50d1d93a"
+    },
+    {
+      "path": "skillopt/model/codex_harness.py",
+      "source": "SkillOpt/skillopt/model/codex_harness.py",
+      "source_sha256": "016a1f488b3afe061aa4d31ab7266f520a06d592a4c3a3dc81feae60e0ed5fb6",
+      "modified": false,
+      "release_sha256": "016a1f488b3afe061aa4d31ab7266f520a06d592a4c3a3dc81feae60e0ed5fb6"
+    },
+    {
+      "path": "skillopt/model/common.py",
+      "source": "SkillOpt/skillopt/model/common.py",
+      "source_sha256": "436b54b3faa418a533477645e650d6cd08384645dbab0dc6b23199658ba21780",
+      "modified": false,
+      "release_sha256": "436b54b3faa418a533477645e650d6cd08384645dbab0dc6b23199658ba21780"
+    },
+    {
+      "path": "skillopt/model/copilot_backend.py",
+      "source": "SkillOpt/skillopt/model/copilot_backend.py",
+      "source_sha256": "51aa26ae359905f81578dec4dd402f7e3c7e4e862f1fcbc167baf3f106fbc6af",
+      "modified": false,
+      "release_sha256": "51aa26ae359905f81578dec4dd402f7e3c7e4e862f1fcbc167baf3f106fbc6af"
+    },
+    {
+      "path": "skillopt/model/jev_client.py",
+      "source": "SkillOpt/skillopt/model/jev_client.py",
+      "source_sha256": "4592680ec1f351669bc9d6ef570a0171f89c7663b2b05c92e5bce6fa73b14203",
+      "modified": false,
+      "release_sha256": "4592680ec1f351669bc9d6ef570a0171f89c7663b2b05c92e5bce6fa73b14203"
+    },
+    {
+      "path": "skillopt/model/minimax_backend.py",
+      "source": "SkillOpt/skillopt/model/minimax_backend.py",
+      "source_sha256": "9bcf6d792d25f27000b263a41cae49a97cbc4b74f0dd2addb6f31104fa6e84f9",
+      "modified": false,
+      "release_sha256": "9bcf6d792d25f27000b263a41cae49a97cbc4b74f0dd2addb6f31104fa6e84f9"
+    },
+    {
+      "path": "skillopt/model/openai_compatible_backend.py",
+      "source": "SkillOpt/skillopt/model/openai_compatible_backend.py",
+      "source_sha256": "52ebaa5fa69a43c2adb2c7a60767d49b77226ad787c8e347b19fdcd5aa3c7ba6",
+      "modified": false,
+      "release_sha256": "52ebaa5fa69a43c2adb2c7a60767d49b77226ad787c8e347b19fdcd5aa3c7ba6"
+    },
+    {
+      "path": "skillopt/model/qwen_backend.py",
+      "source": "SkillOpt/skillopt/model/qwen_backend.py",
+      "source_sha256": "1c7b0886457325dc8a20083c76f7a700ce83e300a1c7085e110d3482c85bba13",
+      "modified": false,
+      "release_sha256": "1c7b0886457325dc8a20083c76f7a700ce83e300a1c7085e110d3482c85bba13"
+    },
+    {
+      "path": "skillopt/model/router.py",
+      "source": "SkillOpt/skillopt/model/router.py",
+      "source_sha256": "3265614f352cd0dd665f39eb351278351b0f3c98f7dc3cde9a6b4b005015e5fb",
+      "modified": false,
+      "release_sha256": "3265614f352cd0dd665f39eb351278351b0f3c98f7dc3cde9a6b4b005015e5fb"
+    },
+    {
+      "path": "skillopt/prompts/__init__.py",
+      "source": "SkillOpt/skillopt/prompts/__init__.py",
+      "source_sha256": "50c017a18c35d990bf24d5efa4019aaa13bb3ef8db0e2b50dcab5c923a376455",
+      "modified": false,
+      "release_sha256": "50c017a18c35d990bf24d5efa4019aaa13bb3ef8db0e2b50dcab5c923a376455"
+    },
+    {
+      "path": "skillopt/prompts/analyst_error.md",
+      "source": "SkillOpt/skillopt/prompts/analyst_error.md",
+      "source_sha256": "40eaf561c7fdbdfc1c7a1febd9f7c3540270ca6d5e7e0a8798c7c90b8d303200",
+      "modified": false,
+      "release_sha256": "40eaf561c7fdbdfc1c7a1febd9f7c3540270ca6d5e7e0a8798c7c90b8d303200"
+    },
+    {
+      "path": "skillopt/prompts/analyst_error_full_rewrite.md",
+      "source": "SkillOpt/skillopt/prompts/analyst_error_full_rewrite.md",
+      "source_sha256": "a81389ca63e75f13d6aca4d2f01cd6825a364e9cca833f316de125014a2f7365",
+      "modified": false,
+      "release_sha256": "a81389ca63e75f13d6aca4d2f01cd6825a364e9cca833f316de125014a2f7365"
+    },
+    {
+      "path": "skillopt/prompts/analyst_error_rewrite.md",
+      "source": "SkillOpt/skillopt/prompts/analyst_error_rewrite.md",
+      "source_sha256": "c393358b2be63d49bc8400944f17bcfb45f58aed5959cf6a46c2e1c1caefcd1b",
+      "modified": false,
+      "release_sha256": "c393358b2be63d49bc8400944f17bcfb45f58aed5959cf6a46c2e1c1caefcd1b"
+    },
+    {
+      "path": "skillopt/prompts/analyst_success.md",
+      "source": "SkillOpt/skillopt/prompts/analyst_success.md",
+      "source_sha256": "0ffc8f85e13af2b14e1b9f3307a44d30ecf60e9d803ccb9190fdd9785e43fabc",
+      "modified": false,
+      "release_sha256": "0ffc8f85e13af2b14e1b9f3307a44d30ecf60e9d803ccb9190fdd9785e43fabc"
+    },
+    {
+      "path": "skillopt/prompts/analyst_success_full_rewrite.md",
+      "source": "SkillOpt/skillopt/prompts/analyst_success_full_rewrite.md",
+      "source_sha256": "359a7481e348a89d51e5c7ee60a3d4d1d7a5ce7fdd8193d490c64f2667aeec55",
+      "modified": false,
+      "release_sha256": "359a7481e348a89d51e5c7ee60a3d4d1d7a5ce7fdd8193d490c64f2667aeec55"
+    },
+    {
+      "path": "skillopt/prompts/analyst_success_rewrite.md",
+      "source": "SkillOpt/skillopt/prompts/analyst_success_rewrite.md",
+      "source_sha256": "758bfe107d15ba1b5318f7191ea9e965fb09982b12599d62fee9db0d823f22f0",
+      "modified": false,
+      "release_sha256": "758bfe107d15ba1b5318f7191ea9e965fb09982b12599d62fee9db0d823f22f0"
+    },
+    {
+      "path": "skillopt/prompts/lr_autonomous.md",
+      "source": "SkillOpt/skillopt/prompts/lr_autonomous.md",
+      "source_sha256": "667c78c7873a28fae0e6f47c5c6ed556d76dfe337c74da986757c9e4fadb1f0e",
+      "modified": false,
+      "release_sha256": "667c78c7873a28fae0e6f47c5c6ed556d76dfe337c74da986757c9e4fadb1f0e"
+    },
+    {
+      "path": "skillopt/prompts/merge_failure.md",
+      "source": "SkillOpt/skillopt/prompts/merge_failure.md",
+      "source_sha256": "071313895da226840164ccda6e7f01d5f849ea128037d3f337cddab66ae799db",
+      "modified": false,
+      "release_sha256": "071313895da226840164ccda6e7f01d5f849ea128037d3f337cddab66ae799db"
+    },
+    {
+      "path": "skillopt/prompts/merge_failure_full_rewrite.md",
+      "source": "SkillOpt/skillopt/prompts/merge_failure_full_rewrite.md",
+      "source_sha256": "adef4b6e8f0b1d7cf992e4bd9a34f633375b122cc054477c305a228627ec79ae",
+      "modified": false,
+      "release_sha256": "adef4b6e8f0b1d7cf992e4bd9a34f633375b122cc054477c305a228627ec79ae"
+    },
+    {
+      "path": "skillopt/prompts/merge_failure_rewrite.md",
+      "source": "SkillOpt/skillopt/prompts/merge_failure_rewrite.md",
+      "source_sha256": "e9cd2289d8515bca4561e52d3c8da14a2fe97d1b2e77d50f0d34f2fb257326c1",
+      "modified": false,
+      "release_sha256": "e9cd2289d8515bca4561e52d3c8da14a2fe97d1b2e77d50f0d34f2fb257326c1"
+    },
+    {
+      "path": "skillopt/prompts/merge_final.md",
+      "source": "SkillOpt/skillopt/prompts/merge_final.md",
+      "source_sha256": "b2c7b452032fbbe3b223e877b766ea6202775d685c3b32e68956a402e775b84b",
+      "modified": false,
+      "release_sha256": "b2c7b452032fbbe3b223e877b766ea6202775d685c3b32e68956a402e775b84b"
+    },
+    {
+      "path": "skillopt/prompts/merge_final_full_rewrite.md",
+      "source": "SkillOpt/skillopt/prompts/merge_final_full_rewrite.md",
+      "source_sha256": "21ee282d5720dd07dcea9ddd3cce2de893adeeed51518a0c241590130f1635bd",
+      "modified": false,
+      "release_sha256": "21ee282d5720dd07dcea9ddd3cce2de893adeeed51518a0c241590130f1635bd"
+    },
+    {
+      "path": "skillopt/prompts/merge_final_rewrite.md",
+      "source": "SkillOpt/skillopt/prompts/merge_final_rewrite.md",
+      "source_sha256": "6a79e19eebe2fbbe20f93a6b864c7c157388bbae168980154c0cdac452bbdfe4",
+      "modified": false,
+      "release_sha256": "6a79e19eebe2fbbe20f93a6b864c7c157388bbae168980154c0cdac452bbdfe4"
+    },
+    {
+      "path": "skillopt/prompts/merge_success.md",
+      "source": "SkillOpt/skillopt/prompts/merge_success.md",
+      "source_sha256": "6b816bcf5526d31164b779921f3c8c847541bf92fbe26c6a38b555eb3b753712",
+      "modified": false,
+      "release_sha256": "6b816bcf5526d31164b779921f3c8c847541bf92fbe26c6a38b555eb3b753712"
+    },
+    {
+      "path": "skillopt/prompts/merge_success_full_rewrite.md",
+      "source": "SkillOpt/skillopt/prompts/merge_success_full_rewrite.md",
+      "source_sha256": "8f1339cd57ed41af82f8ac7675891a9a58412b5c7ef4e6762a12ad8caad347ca",
+      "modified": false,
+      "release_sha256": "8f1339cd57ed41af82f8ac7675891a9a58412b5c7ef4e6762a12ad8caad347ca"
+    },
+    {
+      "path": "skillopt/prompts/merge_success_rewrite.md",
+      "source": "SkillOpt/skillopt/prompts/merge_success_rewrite.md",
+      "source_sha256": "2b293d9a16da199cade8bdade560b12553577ad66aacb0f9de3ae979aa150ab7",
+      "modified": false,
+      "release_sha256": "2b293d9a16da199cade8bdade560b12553577ad66aacb0f9de3ae979aa150ab7"
+    },
+    {
+      "path": "skillopt/prompts/meta_skill.md",
+      "source": "SkillOpt/skillopt/prompts/meta_skill.md",
+      "source_sha256": "b2bab7f7635cd2a94348de6adf15ceaa247ddabd0a2a8bb7c53eab5cfca7deba",
+      "modified": false,
+      "release_sha256": "b2bab7f7635cd2a94348de6adf15ceaa247ddabd0a2a8bb7c53eab5cfca7deba"
+    },
+    {
+      "path": "skillopt/prompts/ranking.md",
+      "source": "SkillOpt/skillopt/prompts/ranking.md",
+      "source_sha256": "8bf37725b7b328d8d54af7a8fb173179bdd0f02b57399ed2cc7a5b5d25edea8a",
+      "modified": false,
+      "release_sha256": "8bf37725b7b328d8d54af7a8fb173179bdd0f02b57399ed2cc7a5b5d25edea8a"
+    },
+    {
+      "path": "skillopt/prompts/ranking_rewrite.md",
+      "source": "SkillOpt/skillopt/prompts/ranking_rewrite.md",
+      "source_sha256": "2ff8c755188704352cb7dd5c57bbce66c506145a5a5cd212b8881bd09d608031",
+      "modified": false,
+      "release_sha256": "2ff8c755188704352cb7dd5c57bbce66c506145a5a5cd212b8881bd09d608031"
+    },
+    {
+      "path": "skillopt/prompts/rewrite_skill.md",
+      "source": "SkillOpt/skillopt/prompts/rewrite_skill.md",
+      "source_sha256": "2da412ee1d92ab32e59f8a33e2816a2c315edef5e2906d7628d8d093ae0dc68a",
+      "modified": false,
+      "release_sha256": "2da412ee1d92ab32e59f8a33e2816a2c315edef5e2906d7628d8d093ae0dc68a"
+    },
+    {
+      "path": "skillopt/prompts/slow_update.md",
+      "source": "SkillOpt/skillopt/prompts/slow_update.md",
+      "source_sha256": "7f6f97d2283a370ad072a91ad61e152551f4f4eb4f519c9a1c5c60679b4782f2",
+      "modified": false,
+      "release_sha256": "7f6f97d2283a370ad072a91ad61e152551f4f4eb4f519c9a1c5c60679b4782f2"
+    },
+    {
+      "path": "skillopt/types.py",
+      "source": "SkillOpt/skillopt/types.py",
+      "source_sha256": "f8f425c44f352255dd36a5bd6438ae0aafbc671d5e84af349ccb32c9674fddfa",
+      "modified": false,
+      "release_sha256": "f8f425c44f352255dd36a5bd6438ae0aafbc671d5e84af349ccb32c9674fddfa"
+    },
+    {
+      "path": "skillopt/utils/__init__.py",
+      "source": "SkillOpt/skillopt/utils/__init__.py",
+      "source_sha256": "7a2f608332c095057fa82173f4841dee1d6f9f7a127b35a4770bf418319bc5f0",
+      "modified": false,
+      "release_sha256": "7a2f608332c095057fa82173f4841dee1d6f9f7a127b35a4770bf418319bc5f0"
+    },
+    {
+      "path": "skillopt/utils/console.py",
+      "source": "SkillOpt/skillopt/utils/console.py",
+      "source_sha256": "211f0f4370b28044f826f04df10ea84388879432471166add335fef66e5f8869",
+      "modified": false,
+      "release_sha256": "211f0f4370b28044f826f04df10ea84388879432471166add335fef66e5f8869"
+    },
+    {
+      "path": "skillopt/utils/json_utils.py",
+      "source": "SkillOpt/skillopt/utils/json_utils.py",
+      "source_sha256": "77d06263ab9dd6537c52c80a7cd4614d2a0362ed933407725a032bb095738589",
+      "modified": false,
+      "release_sha256": "77d06263ab9dd6537c52c80a7cd4614d2a0362ed933407725a032bb095738589"
+    },
+    {
+      "path": "skillopt/utils/scoring.py",
+      "source": "SkillOpt/skillopt/utils/scoring.py",
+      "source_sha256": "f5756974a6d0f62f45bc408cc18ea13376eb1ab6592a351e8722d53860fcb8e9",
+      "modified": false,
+      "release_sha256": "f5756974a6d0f62f45bc408cc18ea13376eb1ab6592a351e8722d53860fcb8e9"
+    },
+    {
+      "path": "tests/test_alfworld_combinations.py",
+      "source": "SkillOpt/tests/test_alfworld_combinations.py",
+      "source_sha256": "0e139baa38584bab3fb205c03068903eb035b327d0455e35f7a321a295e559a0",
+      "modified": false,
+      "release_sha256": "0e139baa38584bab3fb205c03068903eb035b327d0455e35f7a321a295e559a0"
+    },
+    {
+      "path": "tests/test_alfworld_jev_ctrl.py",
+      "source": "SkillOpt/tests/test_alfworld_jev_ctrl.py",
+      "source_sha256": "51304058358768182033667497331298e696e2368b0b0354f2678ac798616726",
+      "modified": false,
+      "release_sha256": "51304058358768182033667497331298e696e2368b0b0354f2678ac798616726"
+    },
+    {
+      "path": "tests/test_alfworld_metrics.py",
+      "source": "SkillOpt/tests/test_alfworld_metrics.py",
+      "source_sha256": "798726474bcaccb753aaa1e0a7e27f0802010bb0342b0bdb9b240d12c3651632",
+      "modified": false,
+      "release_sha256": "798726474bcaccb753aaa1e0a7e27f0802010bb0342b0bdb9b240d12c3651632"
+    },
+    {
+      "path": "tests/test_alfworld_paths.py",
+      "source": "SkillOpt/tests/test_alfworld_paths.py",
+      "source_sha256": "4462952cf92d2a8e1f5011b704002578f7b9013438362d14e7187b8e44e72cc4",
+      "modified": false,
+      "release_sha256": "4462952cf92d2a8e1f5011b704002578f7b9013438362d14e7187b8e44e72cc4"
+    },
+    {
+      "path": "tests/test_officeqa_jev_ctrl.py",
+      "source": "SkillOpt/tests/test_officeqa_jev_ctrl.py",
+      "source_sha256": "3d56d8720c12d3e749cbf6a38af87c3d03432e2ad29186f4bf7a749f635afdb0",
+      "modified": false,
+      "release_sha256": "3d56d8720c12d3e749cbf6a38af87c3d03432e2ad29186f4bf7a749f635afdb0"
+    },
+    {
+      "path": "tests/test_officeqa_metrics.py",
+      "source": "SkillOpt/tests/test_officeqa_metrics.py",
+      "source_sha256": "e050caeafe73f5ec0c2ebb33e8eca24ed225f365c165f115c3d47ed16bdb832f",
+      "modified": false,
+      "release_sha256": "e050caeafe73f5ec0c2ebb33e8eca24ed225f365c165f115c3d47ed16bdb832f"
+    },
+    {
+      "path": "tests/test_spreadsheet_combinations.py",
+      "source": "SkillOpt/tests/test_spreadsheet_combinations.py",
+      "source_sha256": "b59e77001df677cbf18fa3723448f101a1ca0d0285559cffc426b28eee63c8cf",
+      "modified": false,
+      "release_sha256": "b59e77001df677cbf18fa3723448f101a1ca0d0285559cffc426b28eee63c8cf"
+    },
+    {
+      "path": "tests/test_spreadsheet_jev_ctrl.py",
+      "source": "SkillOpt/tests/test_spreadsheet_jev_ctrl.py",
+      "source_sha256": "59bd89b879a9d1187d6da7b136aec289958d962d78acff01f62c91c66fb45d54",
+      "modified": false,
+      "release_sha256": "59bd89b879a9d1187d6da7b136aec289958d962d78acff01f62c91c66fb45d54"
+    },
+    {
+      "path": "tests/test_spreadsheet_metrics.py",
+      "source": "SkillOpt/tests/test_spreadsheet_metrics.py",
+      "source_sha256": "5e6535914098f77b4934577216437c0ddb11e33d5bba5df654350c11d37d4c4d",
+      "modified": true,
+      "release_sha256": "20a9fb50961d5e1c120ce7a5a65dfe1c55dec581be9a20029e57adef53fb866c"
+    },
+    {
+      "path": "scripts/materialize_spreadsheetbench.py",
+      "source": "SkillOpt/scripts/materialize_local_benchmarks.py",
+      "source_sha256": "d5115062426e53df8dbea82d4f1bc6d5b07e3ea5920164100554efd383c32cce",
+      "modified": true,
+      "release_sha256": "63a2fcd58280633a19b2fc55929c4824b086de0ef3801a343236a41cd918c38c"
+    },
+    {
+      "path": "skillopt/evaluation/__init__.py",
+      "source": "SkillOpt/skillopt/evaluation/__init__.py",
+      "source_sha256": "1d34dd85f77152bca307443ec0ad4609cdc0f8fb0d68638d1e1235d2e5bbc854",
+      "modified": false,
+      "release_sha256": "1d34dd85f77152bca307443ec0ad4609cdc0f8fb0d68638d1e1235d2e5bbc854"
+    },
+    {
+      "path": "skillopt/evaluation/gate.py",
+      "source": "SkillOpt/skillopt/evaluation/gate.py",
+      "source_sha256": "3c2405f13288e97f53afa0bdfc0752ba6917c51edd1904a810deb4b5a1a81bef",
+      "modified": false,
+      "release_sha256": "3c2405f13288e97f53afa0bdfc0752ba6917c51edd1904a810deb4b5a1a81bef"
+    }
+  ]
+}

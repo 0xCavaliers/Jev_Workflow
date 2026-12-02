@@ -1,0 +1,4 @@
+_base_: default.yaml
+# Single-point run: only Jev decision point #7 is enabled; everything else follows the baseline protocol.
+env:
+  jev_points: [7]

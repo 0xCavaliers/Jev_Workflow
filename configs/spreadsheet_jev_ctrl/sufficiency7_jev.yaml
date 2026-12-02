@@ -1,0 +1,16 @@
+_base_: ../spreadsheetbench/pro_eval_react.yaml
+# #7 Information Sufficiency (ReAct baseline): until solution.py is first written, Jev answers after
+# each inspection whether the information gathered is enough to write a correct script (Noul, 0.5).
+# "Not enough": an attempt to write solution.py is refused and the LLM is told to inspect more.
+# "Enough": a further inspection is refused and the LLM is told to write solution.py.
+# The LLM still chooses what to inspect (its commands run as in the baseline); revising and stopping
+# after the first write are unchanged. At most 6 inspections and 2 refusals per task, then forced on.
+env:
+  name: spreadsheet_jev_ctrl
+  point: 7
+  sufficiency_threshold: 0.5
+  max_probes: 6
+  jev_model: jev-latest
+  jev_endpoint: https://api.typesafe.ai/v1/systemone
+  jev_timeout: 60
+  jev_retries: 3

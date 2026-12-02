@@ -1,0 +1,7 @@
+_base_: default.yaml
+
+# Baseline eval with the same target model/backend as the OfficeQA Jev experiments.
+model:
+  backend: openai_compatible
+  optimizer: gpt-5.4-mini
+  target: gpt-5.4-mini

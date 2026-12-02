@@ -1,0 +1,13 @@
+_base_: default.yaml
+
+model:
+  backend: openai_compatible
+  optimizer: gpt-5.4-mini
+  target: gpt-5.4-mini
+
+evaluation:
+  test_env_num: 0
+
+env:
+  skill_init: ckpt/spreadsheetbench/gpt5.5_skill.md
+  workers: 4

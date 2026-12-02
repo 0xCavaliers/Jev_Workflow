@@ -1,0 +1,13 @@
+_base_: ../spreadsheetbench/pro_eval_react.yaml
+# #6 Information Acquisition Strategy (ReAct baseline): whenever the LLM calls bash for anything other
+# than running solution.py, its command is not executed; Jev picks the next inspection from a menu
+# built from the workbook (all-sheets overview, answer area, sheet overview, more rows, last rows, formulas, column
+# profile, structure, saved output) and its result is the tool output. The LLM still decides when to
+# inspect, writes and runs solution.py, and stops.
+env:
+  name: spreadsheet_jev_ctrl
+  point: 6
+  jev_model: jev-latest
+  jev_endpoint: https://api.typesafe.ai/v1/systemone
+  jev_timeout: 60
+  jev_retries: 3

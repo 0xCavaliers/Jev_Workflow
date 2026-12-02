@@ -1,0 +1,4 @@
+_base_: default.yaml
+env:
+  jev_points: [6, 2, 9]
+  skill_init: ckpt/alfworld_jev_ctrl/gpt5.5_skill_combo6_2_9.md

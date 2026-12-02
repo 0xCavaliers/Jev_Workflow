@@ -1,0 +1,8 @@
+_base_: ../spreadsheetbench/pro_eval.yaml
+# LLM self-check for #8: after the script runs, the target LLM gets the same evidence and the same
+# question as the Jev gate and answers accept/reject in a separate call. Rejection sends the same
+# feedback for one revision. This is the LLM decision that gate8_jev.yaml replaces with Jev.
+env:
+  name: spreadsheet_jev_ctrl
+  gate: llm
+  max_gate_revisions: 1
