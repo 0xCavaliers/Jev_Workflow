@@ -27,7 +27,8 @@ It is distributed under the paper's
 [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
 Source: <https://arxiv.org/html/2611.39088v1/jev_method_latex.png>.
 Only rectangular cropping was applied; retained pixels, labels, and arrows
-are unchanged. Crop coordinates are recorded in `assets/README.md`.
+are unchanged. The crop rectangle in the 992 × 1404 source image starts
+at left 26, top 420, with width 720 and height 270 pixels (zero-based, top-left origin).
 
 Benchmark payloads, source documents, and workbooks are not redistributed here.
 The included split manifests identify tasks and retain their local ordering.
