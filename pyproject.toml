@@ -24,6 +24,9 @@ jev-eval = "scripts.eval_only:main"
 Paper = "https://arxiv.org/abs/2611.39088"
 Repository = "https://github.com/0xCavaliers/Jev_Workflow"
 
+[tool.setuptools]
+license-files = ["LICENSE", "LICENSES/*.txt", "THIRD_PARTY_NOTICES.md"]
+
 [tool.setuptools.packages.find]
 include = ["skillopt", "skillopt.*", "scripts"]
 

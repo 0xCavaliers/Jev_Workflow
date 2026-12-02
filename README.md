@@ -4,7 +4,7 @@ Code for **When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agen
 
 论文 **When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows**（Jev 何时有益、何时有害：LLM 智能体工作流中的高层决策委托）的配套代码。
 
-[Paper / 论文](https://arxiv.org/abs/2611.39088) · [HTML](https://arxiv.org/html/2611.39088v1) · [Release scope / 发布范围](docs/release_scope.md)
+[Paper / 论文](https://arxiv.org/abs/2611.39088) · [HTML](https://arxiv.org/html/2611.39088v1) · [Configuration / 配置](docs/configuration.md)
 
 Tongxi Wu, Kai Chen, Yukun Wang, Xinfeng Li, Yanqi Bao, and Yang Gao
 
@@ -71,9 +71,8 @@ combined decision delegation on OfficeQA Pro, ALFWorld, and SpreadsheetBench.
 It includes decision controllers, baseline workflows, Skill prompts, YAML
 configurations, evaluation metrics, and offline tests. Benchmark data must be
 obtained separately using the [data preparation instructions](data/README.md).
-Model weights and raw experiment trajectories are not distributed here.
 
-本仓库提供 OfficeQA Pro、ALFWorld 和 SpreadsheetBench 上单点与组合决策委托的评测实现，包含决策控制器、基线工作流、Skill 提示词、YAML 配置、评测指标和离线测试。基准数据需按照[数据准备说明](data/README.md)单独获取，模型权重和原始实验轨迹不在本仓库中分发。
+本仓库提供 OfficeQA Pro、ALFWorld 和 SpreadsheetBench 上单点与组合决策委托的评测实现，包含决策控制器、基线工作流、Skill 提示词、YAML 配置、评测指标和离线测试。基准数据需按照[数据准备说明](data/README.md)单独获取。
 
 | Workflow | Main single-point settings | Additional settings |
 | --- | --- | --- |
@@ -87,15 +86,14 @@ Model weights and raw experiment trajectories are not distributed here.
 | ALFWorld | #2 持物行动、#3 任务分类、#6 搜索、#7 拿取、#9 失败恢复 | 部分组合配置、完整历史的主模型对照 |
 | SpreadsheetBench | #6 工作簿检查、#7 编写代码前的充分性判断、#8 结果验证 | 部分组合配置、主模型验证对照 |
 
-The taxonomy describes ten candidate decision functions. This release does not
-implement every function in every workflow. Earlier exploratory configurations
-are also retained; see [the configuration map](docs/release_scope.md).
+See the [configuration guide](docs/configuration.md) for decision settings,
+workflow controls, and their corresponding Skill prompts.
 
-论文的分类体系包含十类候选决策功能，但本次发布并未在每个工作流中实现全部功能。仓库也保留了部分早期探索配置，具体对应关系见[配置说明](docs/release_scope.md)。
+各决策设置、工作流对照及对应的 Skill 提示词见[配置指南](docs/configuration.md)。
 
 ```text
 configs/                       Baselines, delegation settings, and controls
-ckpt/                          Skill prompts (Markdown, not model weights)
+ckpt/                          Skill prompts (Markdown)
 skillopt/envs/*_jev_ctrl/       Workflow-specific decision controllers
 skillopt/envs/{officeqa,alfworld,spreadsheetbench}/
                                Base environments, execution, and scoring
@@ -105,7 +103,7 @@ data/                          Task identifiers and ALFWorld path manifests
 tests/                         Offline controller and metric tests
 ```
 
-目录说明：`configs/` 保存基线、委托配置与对照设置；`ckpt/` 保存 Markdown 格式的 Skill 提示词，并非模型权重。`skillopt/envs/*_jev_ctrl/` 实现各工作流的决策控制器，其对应基础环境负责执行与评分。`skillopt/model/jev_client.py` 是 Jev HTTP 客户端；`scripts/` 包含评测、数据准备和分析脚本；`data/` 保存任务 ID 与 ALFWorld 路径清单；`tests/` 包含控制器和指标的离线测试。
+目录说明：`configs/` 保存基线、委托配置与对照设置；`ckpt/` 保存 Markdown 格式的 Skill 提示词。`skillopt/envs/*_jev_ctrl/` 实现各工作流的决策控制器，其对应基础环境负责执行与评分。`skillopt/model/jev_client.py` 是 Jev HTTP 客户端；`scripts/` 包含评测、数据准备和分析脚本；`data/` 保存任务 ID 与 ALFWorld 路径清单；`tests/` 包含控制器和指标的离线测试。
 
 ## Installation / 安装
 
@@ -165,11 +163,10 @@ the original task ordering for ALFWorld and SpreadsheetBench.
 
 ## Run evaluation / 运行评测
 
-The examples use the original default host identifier, `gpt-5.4-mini`.
-Provider access and model availability are required. Runs call paid model APIs;
-the offline tests below do not.
+The examples use `gpt-5.4-mini` as the host model. Configure your API credentials
+before running an evaluation.
 
-以下示例沿用原始默认主模型标识 `gpt-5.4-mini`，运行前需确保对应模型可用且具备服务访问权限。评测会调用付费模型 API；后文的离线测试不会调用这些 API。
+以下示例使用 `gpt-5.4-mini` 作为主模型。运行评测前，请先配置 API 凭据。
 
 ### OfficeQA Pro
 
@@ -202,9 +199,9 @@ Use `configs/alfworld/pro_eval_fullhist.yaml` with
 `ckpt/alfworld/gpt5.5_skill.md` for the full-history host-only control.
 The short-history baseline is `configs/alfworld/pro_eval.yaml`.
 Individual ALFWorld settings use different Skill files, listed in the
-[configuration map](docs/release_scope.md).
+[configuration map](docs/configuration.md).
 
-完整历史的主模型对照使用 `configs/alfworld/pro_eval_fullhist.yaml`，搭配 `ckpt/alfworld/gpt5.5_skill.md`。短历史基线为 `configs/alfworld/pro_eval.yaml`。不同 ALFWorld 委托配置使用的 Skill 文件不同，详见[配置说明](docs/release_scope.md)。
+完整历史的主模型对照使用 `configs/alfworld/pro_eval_fullhist.yaml`，搭配 `ckpt/alfworld/gpt5.5_skill.md`。短历史基线为 `configs/alfworld/pro_eval.yaml`。不同 ALFWorld 委托配置使用的 Skill 文件不同，详见[配置说明](docs/configuration.md)。
 
 ### SpreadsheetBench
 
@@ -218,10 +215,10 @@ python scripts/eval_only.py \
 
 Use `configs/spreadsheetbench/pro_eval_react.yaml` for native ReAct, or
 `configs/spreadsheet_jev_ctrl/verify8_react_llm.yaml` for host verification.
-Generated Python executes locally; use a disposable environment for benchmark
-runs. The executor removes API credentials from the generated-code process.
+The executor runs the generated Python scripts in a dedicated working directory
+and removes API credentials from their process environment.
 
-原生 ReAct 使用 `configs/spreadsheetbench/pro_eval_react.yaml`；由主模型进行验证的对照使用 `configs/spreadsheet_jev_ctrl/verify8_react_llm.yaml`。生成的 Python 代码会在本地执行，建议在可丢弃的环境中运行基准评测。执行器会从生成代码的子进程环境中移除 API 凭据。
+原生 ReAct 使用 `configs/spreadsheetbench/pro_eval_react.yaml`；由主模型进行验证的对照使用 `configs/spreadsheet_jev_ctrl/verify8_react_llm.yaml`。执行器在独立工作目录中运行生成的 Python 脚本，并从其进程环境中移除 API 凭据。
 
 Append `--cfg-options model.target=MODEL_ID env.workers=1` to switch the host
 and reduce concurrency. For a small trial, also append `--test_env_num 1`.
@@ -248,12 +245,10 @@ python scripts/summarize_alfworld_jev.py --help
 python scripts/analyze_spreadsheet_jev.py --help
 ```
 
-Read host and Jev token counts separately. A sum of their token counts is not
-a monetary cost estimate. Reproducing the paper's exact scores requires matching
-model versions, data, prompts, and run settings. The repository does not include
-the raw results or complete per-run configuration snapshots for all six hosts.
+The summaries report task accuracy or success together with separate token
+and call counts for the host model and Jev.
 
-请分别查看主模型与 Jev 的 token 用量，两者相加并不能直接换算为费用。复现论文中的具体分数需要匹配模型版本、数据、提示词和运行设置。本仓库不包含全部六个主模型的原始结果和完整的逐次运行配置快照。
+汇总结果同时报告任务准确率或成功率，以及主模型与 Jev 各自的 token 用量和调用次数。
 
 ## Offline tests / 离线测试
 
@@ -263,9 +258,8 @@ python -m pytest tests -q
 
 These tests cover decision routing, combination behavior, error handling,
 path resolution, and metrics with local fixtures and mocked model responses.
-They do not establish end-to-end benchmark scores.
 
-这些测试使用本地测试数据和模拟模型响应，检查决策路由、组合行为、错误处理、路径解析和评测指标，不用于验证端到端基准分数。
+这些测试使用本地测试数据和模拟模型响应，检查决策路由、组合行为、错误处理、路径解析和评测指标。
 
 ## Citation / 引用
 

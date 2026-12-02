@@ -6,7 +6,7 @@ env:
   name: officeqa_jev_ctrl
   skill_init: ckpt/officeqa_jev_ctrl/gpt5.5_skill_ctrl.md
   max_tool_turns: 24
-  # Enabled Jev decision points; drop entries for ablations (e.g. [3, 6, 7, 8, 9] = previous run).
+  # Enabled Jev decision points; individual configs override this list.
   jev_points: [3, 6, 7, 8, 9, 10]
   sufficiency_threshold: 0.70
   verification_threshold: 0.60

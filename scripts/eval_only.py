@@ -9,7 +9,7 @@ Usage
         --split_dir /path/to/split \
         --out_root outputs/eval_skill0
 
-All YAML keys can be overridden from the CLI, same as train.py.
+Override YAML settings with --cfg-options section.key=value.
 """
 from __future__ import annotations
 
@@ -64,7 +64,7 @@ def _set_role_if_default(
         cfg[key] = value
 
 
-# ── Reuse registry from train.py ───────────────────────────────────────────
+# ── Benchmark registry ────────────────────────────────────────────────────
 
 _ENV_REGISTRY: dict[str, type] = {}
 

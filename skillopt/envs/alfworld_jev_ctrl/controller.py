@@ -182,7 +182,7 @@ class _DecisionPoint:
 
 
 class _SearchPoint(_DecisionPoint):
-    # Payload kept identical to the #6 v2 full run (outputs/eval_alfworld_jev_ctrl_..._20261014_181610).
+    # Select a search action from the environment-admissible candidates.
     point = 6
     name = "search"
     marker = re.compile(r"<search_request\b", re.I)

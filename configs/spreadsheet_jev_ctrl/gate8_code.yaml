@@ -1,7 +1,0 @@
-_base_: ../spreadsheetbench/pro_eval.yaml
-# Control for #8: the same gate, evidence and feedback, but a fixed code rule decides (reject when the
-# answer range is entirely empty or holds formulas with no computed value). No Jev call.
-env:
-  name: spreadsheet_jev_ctrl
-  gate: code
-  max_gate_revisions: 1

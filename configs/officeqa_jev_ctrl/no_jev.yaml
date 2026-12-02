@@ -1,5 +1,0 @@
-_base_: default.yaml
-# Protocol-only control: the controller's ledger/computation protocol and module skill, but no Jev call.
-# The first <evidence_state> is accepted and the answer is not verified.
-env:
-  jev_points: []

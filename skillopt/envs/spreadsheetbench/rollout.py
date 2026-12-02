@@ -89,19 +89,8 @@ def _find_test_cases(task_dir: str) -> list[tuple[str, str, str]]:
 
 # ── Auto-verify helper ──────────────────────────────────────────────────────
 
-# The official SpreadsheetBench evaluator never serialises cells to text — it
-# compares in memory and returns only a pass/fail bool. The per-cell report
-# below is a repo-local training aid (fed back to the model on retry and saved
-# into the trajectory for reflection). On most tasks the answer range is a
-# handful of cells, so the full report is tiny. But a few tasks have answer
-# ranges spanning tens of thousands of cells (e.g. 80-42 =
-# 'Consolidate_ALL'!A2:L8000 ≈ 96k cells); dumping every cell explodes the
-# report to several MB, floods the model's context and bloats conversation
-# files. We therefore apply the same head+tail character truncation the rest of
-# the codebase uses for oversized trajectory text (cf. reflect.py / slow_update.py
-# `text[:half] + "...[truncated]...\n" + text[-half:]`): keep the first and last
-# `_MAX_REPORT_CHARS // 2` chars so both the leading and trailing wrong cells
-# stay visible. Small reports are unchanged.
+# Keep per-cell diagnostics within a bounded context budget. Large answer
+# ranges use head-and-tail truncation so both ends of the report stay visible.
 _MAX_REPORT_CHARS = 12000      # head+tail char budget (~6000 head + 6000 tail)
 
 
@@ -195,8 +184,7 @@ def _auto_verify_output(
         wb_gold.close()
 
     report = "\n".join(lines)
-    # Head+tail truncation, matching reflect.py / slow_update.py: keep the first
-    # and last half so both leading and trailing wrong cells remain visible.
+    # Retain leading and trailing cell diagnostics within the report budget.
     if len(report) > _MAX_REPORT_CHARS:
         half = _MAX_REPORT_CHARS // 2
         report = (

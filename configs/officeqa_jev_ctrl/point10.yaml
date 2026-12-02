@@ -1,5 +1,0 @@
-_base_: default.yaml
-# #10 (stop or keep retrieving) only runs after #7 rejections, so it is tested as [7, 10] and
-# compared with point7.yaml.
-env:
-  jev_points: [7, 10]
